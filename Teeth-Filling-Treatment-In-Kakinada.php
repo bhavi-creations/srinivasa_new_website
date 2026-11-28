@@ -141,7 +141,7 @@
 
           <div>
 
-            <h3>WHEN DO YOU NEED<br>A TEETH FILLING?</h3>
+                <h3 class="treatment_card_heading">WHEN DO YOU NEED<br>A TEETH FILLING?</h3>
 
             <ul>
 

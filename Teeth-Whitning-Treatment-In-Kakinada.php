@@ -72,7 +72,7 @@
       <div class="col-lg-6">
         <div class="tooth_extraction_card tooth_extraction_img_right">
           <div>
-            <h3>WHAT CAN TEETH WHITENING FIX?</h3>
+          <h3 class="treatment_card_heading">WHAT CAN TEETH<br>WHITENING FIX?</h3>
             <ul>
               <li><i class="bi bi-check-circle-fill"></i> Stains from coffee, tea & red wine</li>
               <li><i class="bi bi-check-circle-fill"></i> Tobacco stains</li>

@@ -171,21 +171,30 @@
 
           <h3>IMPLANT STRUCTURE</h3>
 
-          <ul>
+          <ul class="implant_structure_list">
 
             <li>
               <i class="bi bi-check-circle-fill"></i>
-              <b>Crown</b> - Natural-looking replacement tooth
+              <span class="implant_structure_item">
+                <b>Crown</b>
+                <span>Natural-looking replacement tooth</span>
+              </span>
             </li>
 
             <li>
               <i class="bi bi-check-circle-fill"></i>
-              <b>Abutment</b> - Connector between implant and crown
+              <span class="implant_structure_item">
+                <b>Abutment</b>
+                <span>Connector between implant and crown</span>
+              </span>
             </li>
 
             <li>
               <i class="bi bi-check-circle-fill"></i>
-              <b>Implant Post</b> - Titanium root placed in the jawbone
+              <span class="implant_structure_item">
+                <b>Implant Post</b>
+                <span>Titanium root placed in the jawbone</span>
+              </span>
             </li>
 
           </ul>

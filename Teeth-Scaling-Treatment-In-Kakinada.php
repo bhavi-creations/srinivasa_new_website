@@ -72,7 +72,7 @@
       <div class="col-lg-6">
         <div class="tooth_extraction_card tooth_extraction_img_right">
           <div>
-            <h3>WHY IS TEETH SCALING IMPORTANT?</h3>
+          <h3 class="treatment_card_heading">WHY IS TEETH<br>SCALING IMPORTANT?</h3>
             <ul>
               <li><i class="bi bi-check-circle-fill"></i> Removes plaque and tartar that regular brushing can’t remove</li>
               <li><i class="bi bi-check-circle-fill"></i> Helps prevent gum disease, bleeding, and infections</li>

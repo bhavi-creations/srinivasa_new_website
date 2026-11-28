@@ -10,7 +10,7 @@
     </div>
 
     <h1 class="tooth_extraction_title">FULL MOUTH<br>RESTORATION</h1>
-    <h2 class="tooth_extraction_subtitle">
+    <h2 class="tooth_extraction_subtitle fullmouth_hero_subtitle">
       Rebuild. Restore. Rejuvenate.<br>
       A Complete Transformation<br>
       for a Healthy, Beautiful Smile.

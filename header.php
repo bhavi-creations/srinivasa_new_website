@@ -5,27 +5,24 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Srinivasa Dental</title>
-    <link href="assets/style.css" rel="stylesheet">
-
-
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link href="assets/style.css" rel="stylesheet">
 
 </head>
 
-<body></body>
-
-
-
+<body>
 <nav class="navbar navbar-expand-lg home_section_navbar">
     <div class="container">
         <!-- <a class="navbar-brand home_section_logo" href="#">
             🦷 SRINIVASA <span>DENTAL</span>
         </a> -->
-        <img src="./assets/img/Srinivasa_new.png" alt=" logo" class="img-fluid" style="max-width: 250px;">
+        <a class="navbar-brand site-brand-logo" href="Home.php" aria-label="Srinivasa Dental Hospital home">
+            <img src="./assets/img/Srinivasa_new.png" alt="Srinivasa Dental Hospital" class="img-fluid">
+        </a>
 
-        <button class="navbar-toggler bg-light" data-bs-toggle="collapse" data-bs-target="#home_section_menu">
+        <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#home_section_menu" aria-controls="home_section_menu" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
         </button>
 

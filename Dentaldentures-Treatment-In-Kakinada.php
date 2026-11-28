@@ -140,7 +140,7 @@
 
           <div>
 
-            <h3>WHO CAN BENEFIT FROM<br>DENTURES?</h3>
+                <h3 class="treatment_card_heading">WHO CAN BENEFIT FROM<br>DENTURES?</h3>
 
             <ul>
 

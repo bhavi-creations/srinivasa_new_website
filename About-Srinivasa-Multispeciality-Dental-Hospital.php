@@ -6,7 +6,8 @@
         <div class="about_section_hero_content col-lg-5">
             <div class="about_section_small_title">— ABOUT US</div>
             <h1 class="about_section_hero_title">
-                Creating Healthy Smiles, <span>Every Day.</span>
+                Creating Healthy<br>
+                Smiles, <span>Every Day.</span>
             </h1>
             <p class="about_section_hero_text">
                 At Srinivasa Dental, we are committed to providing world-class dental care with compassion, innovation, and excellence. Your smile is our passion.
@@ -332,7 +333,7 @@
                 </div>
 
                 <div class="col-lg-4">
-                    <img class="about_section_founder_img" src="./assets/img/" alt="Dr.HARSHITHA">
+                    <img class="about_section_founder_img" src="./assets/img/harika.png" alt="Dr.HARSHITHA">
                 </div>
 
                 <div class="col-lg-4">
@@ -399,18 +400,18 @@
                 <div class="col-lg-4">
                     <div class="about_section_founder_content">
                         <!-- <div class="about_section_small_title">MEET OUR FOUNDER</div> -->
-                        <h2 class="about_section_founder_name">DR. PRAVALLIKA </h2>
+                        <h2 class="about_section_founder_name">DR. P. RESHMIKA </h2>
                         <h6 style="color:#d9a441;">BDS - General Dental Surgeon</h6>
                         <p class="mt-4">
                             BDS - General Dental Surgeon
-                            Dr. Pravallika plays a vital role in our practice by expertly managing digital reports and ensuring accurate diagnosis through advanced imaging and analysis. Along with her expertise in digital workflows, she is actively involved in clinical practice, providing quality dental care with a patient-first approach.
+                            Dr. P. RESHMIKA plays a vital role in our practice by expertly managing digital reports and ensuring accurate diagnosis through advanced imaging and analysis. Along with her expertise in digital workflows, she is actively involved in clinical practice, providing quality dental care with a patient-first approach.
                         </p>
                         <!-- <h4 style="color:#d9a441;font-family:cursive;">Srinivasa Rao</h4> -->
                     </div>
                 </div>
 
                 <div class="col-lg-4">
-                    <img class="about_section_founder_img" src="./assets/img/" alt="Dr. PRAVALLIKA">
+                    <img class="about_section_founder_img" src="./assets/img/PRAVALLIKA.png" alt="Dr. P. RESHMIKA">
                 </div>
 
                 <div class="col-lg-4">

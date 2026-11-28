@@ -110,17 +110,17 @@ $category_result = $conn->query($category_sql);
     }
 
     .page-btn:hover {
-        background: #943483;
+        background: var(--brand-green);
         color: #fff;
-        border-color: #943483;
+        border-color: var(--brand-green);
         transform: translateY(-2px);
     }
 
     .page-btn.active {
-        background: #943483;
+        background: var(--brand-green);
         color: #fff;
-        border-color: #943483;
-        box-shadow: 0 8px 20px rgba(148, 52, 131, 0.3);
+        border-color: var(--brand-green);
+        box-shadow: 0 8px 20px rgba(59, 116, 31, 0.3);
     }
 
     .pagination-wrap .page-btn:not(.active) {
@@ -140,7 +140,7 @@ $category_result = $conn->query($category_sql);
     .blog_section {
         display: flex;
         justify-content: center;
-        color: #d27800;
+        color: var(--brand-gold);
         font-weight: 600;
         margin-top: 20px;
         font-family: Georgia, serif;

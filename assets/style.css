@@ -341,16 +341,19 @@
 
    .home_section_service_card {
        background: #fff;
-       border: 1px solid #edf1e8;
+       border: 1px solid #a9cd8c;
        border-radius: 14px;
        padding: 35px 22px;
        text-align: center;
        box-shadow: 0 10px 30px rgba(0, 0, 0, .06);
        height: 100%;
+       display: flex;
+       flex-direction: column;
        transition: .3s;
    }
 
    .home_section_service_card:hover {
+       border-color: #3b741f;
        transform: translateY(-8px);
        box-shadow: 0 15px 35px rgba(0, 0, 0, .12);
    }
@@ -371,12 +374,17 @@
    .home_section_service_card h5 {
        font-weight: 800;
        font-size: 17px;
+       min-height: 2.6em;
+       display: flex;
+       align-items: center;
+       justify-content: center;
    }
 
    .home_section_service_card p {
        font-size: 14px;
        color: #596456;
        min-height: 45px;
+       flex: 1 0 auto;
    }
 
    .home_section_service_link {
@@ -5739,4 +5747,55 @@ textarea {
         flex: 0 0 auto;
         white-space: nowrap;
     }
+}
+
+@media (min-width: 992px) {
+    .home_section_booking > .row {
+        display: grid;
+        grid-template-columns: minmax(170px, 1.25fr) repeat(4, minmax(135px, 1fr)) minmax(92px, 0.72fr);
+        align-items: center;
+        gap: 12px;
+        margin: 0;
+    }
+
+    .home_section_booking > .row > * {
+        width: auto;
+        max-width: none;
+        padding: 0;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 991.98px) {
+    .home_section_booking > .row {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        align-items: center;
+        gap: 12px;
+        margin: 0;
+    }
+
+    .home_section_booking > .row > * {
+        width: auto;
+        max-width: none;
+        padding: 0;
+    }
+
+    .home_section_booking > .row > :first-child,
+    .home_section_booking > .row > :last-child {
+        grid-column: 1 / -1;
+    }
+}
+
+.home_services_swiper .swiper-wrapper {
+    align-items: stretch;
+}
+
+.home_services_swiper .swiper-slide {
+    display: flex;
+    height: auto;
+    align-items: stretch;
+}
+
+.home_services_swiper .home_section_service_card {
+    width: 100%;
 }

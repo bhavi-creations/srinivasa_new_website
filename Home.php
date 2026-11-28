@@ -363,7 +363,7 @@
             The procedure went well, and I feel much better now.</p>
           <div class="home_section_stars">★★★★★</div>
           <div class="home_section_patient">
-            <img src="./assets/img/1.png">
+            <!-- <img src="./assets/img/1.png"> -->
             <div><b>krishnaveni u</b><br></div>
             <!-- <div><b>Marina Masa</b><br><small>Patient</small></div> -->
           </div>
@@ -376,7 +376,7 @@
           <p>Went to srinivasa dental for tooth extraction and root canal...Dr krian raju listened to my problem with patience...he explained me all in detail...throughout the treatment he made me comfortable.</p>
           <div class="home_section_stars">★★★★★</div>
           <div class="home_section_patient">
-            <img src="https://randomuser.me/api/portraits/men/32.jpg">
+            <!-- <img src="https://randomuser.me/api/portraits/men/32.jpg"> -->
             <div><b>Singa Raju</b><br></div>
           </div>
         </div>
@@ -391,7 +391,7 @@
           </p>
           <div class="home_section_stars">★★★★★</div>
           <div class="home_section_patient">
-            <img src="https://randomuser.me/api/portraits/women/68.jpg">
+            <!-- <img src="https://randomuser.me/api/portraits/women/68.jpg"> -->
             <div><b>JOHN SON</b><br></div>
           </div>
         </div>

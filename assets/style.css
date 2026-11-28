@@ -5440,7 +5440,7 @@ button {
 
 .site-brand-logo img {
     display: block;
-    width: clamp(10.5rem, 19vw, 15.625rem);
+    width: clamp(9rem, 16vw, 13.75rem);
     height: auto;
 }
 
@@ -5534,7 +5534,7 @@ textarea {
 
 @media (max-width: 767.98px) {
     .site-brand-logo img {
-        width: clamp(9rem, 46vw, 12.5rem);
+        width: clamp(8rem, 40vw, 10.5rem);
     }
 
     .home_section_hero {
@@ -5648,5 +5648,95 @@ textarea {
 @media (max-width: 1199.98px) {
     .about_section_founder_content {
         padding: 24px;
+    }
+}
+
+@media (min-width: 992px) and (max-width: 1199.98px) {
+    .site-brand-logo {
+        margin-right: 0.5rem;
+    }
+
+    .site-brand-logo img {
+        width: clamp(9rem, 14vw, 10.5rem);
+    }
+
+    .home_section_navbar .navbar-collapse {
+        flex: 1 1 auto;
+        min-width: 0;
+        justify-content: flex-end;
+        gap: 0.5rem;
+    }
+
+    .home_section_navbar .navbar-nav.mx-auto {
+        margin-left: auto !important;
+        margin-right: 0.25rem !important;
+    }
+
+    .home_section_navbar .navbar-nav .nav-link {
+        margin: 0;
+        padding: 0.45rem 0.35rem;
+        font-size: 0.8125rem;
+        white-space: nowrap;
+    }
+
+    .home_section_navbar .navbar-collapse > a {
+        flex: 0 0 auto;
+        white-space: nowrap;
+    }
+
+    .home_section_navbar .home_section_btn_gold {
+        padding: 10px 11px !important;
+        font-size: 0.8125rem;
+    }
+}
+
+@media (min-width: 1024px) {
+    .home_section_navbar {
+        padding: 12px 0;
+    }
+
+    .home_section_navbar > .container {
+        position: relative;
+    }
+
+    .site-brand-logo {
+        margin-right: 0.5rem;
+    }
+
+    .site-brand-logo img {
+        width: clamp(8rem, 11vw, 10rem);
+    }
+
+    .home_section_navbar .navbar-collapse {
+        flex: 1 1 auto;
+        min-width: 0;
+        justify-content: flex-end;
+    }
+
+    .home_section_navbar .navbar-nav.mx-auto {
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, -50%);
+        align-items: center;
+        justify-content: center;
+        gap: 20px;
+        margin: 0 !important;
+        white-space: nowrap;
+        z-index: 2;
+    }
+
+    .home_section_navbar .navbar-nav .nav-link {
+        margin: 0;
+        padding: 0.5rem clamp(0.3rem, 0.5vw, 0.55rem);
+        font-size: clamp(0.75rem, 0.7rem + 0.15vw, 0.875rem);
+        white-space: nowrap;
+    }
+
+    .home_section_navbar .navbar-collapse > a {
+        position: relative;
+        z-index: 3;
+        flex: 0 0 auto;
+        white-space: nowrap;
     }
 }

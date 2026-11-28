@@ -70,7 +70,7 @@
   <div class="home_section_booking">
     <div class="row align-items-center g-3">
       <div class="col-lg-3 d-flex align-items-center gap-3">
-        <div class="home_section_booking_icon"><i class="bi bi-calendar2-check"></i></div>
+        <!-- <div class="home_section_booking_icon"><i class="bi bi-calendar2-check"></i></div> -->
         <div>
           <div class="home_section_booking_title">Book Your<br>Appointment</div>
           <small class="text-white">We're here to help you smile brighter.</small>

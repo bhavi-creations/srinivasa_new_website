@@ -117,6 +117,33 @@
       <div>Privacy Policy &nbsp; | &nbsp; Terms & Conditions</div>
     </div>
   </div>
+
+<style>
+  .whatsapp-link{
+          width: 40px;
+        height: 39px;
+        position: fixed;
+        bottom: 75px;
+        right: 11px;
+        background-color: rgb(37, 211, 102);
+        color: rgb(255, 255, 255);
+        font-size: 30px;
+        text-align: center;
+        padding: 5px;
+        border-radius: 50%;
+        text-decoration: none;
+
+        .whatsapp-link i {
+          width: 30px !important;
+          height: 30px !important;
+        }
+        }
+  </style>
+
+   <a href="https://api.whatsapp.com/send?phone=9246658770" style="color: #fff;" class="whatsapp-link" 
+     target="_blank" >
+     <i class="fab fa-whatsapp" ></i>
+ </a>
 </footer>
 
 <script>

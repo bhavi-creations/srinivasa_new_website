@@ -1,5 +1,5 @@
 <?php
-include './db.connection/db_connection.php';
+include __DIR__ . '/db.connection/db_connection.php';
 
 $blog_input = isset($_GET['id']) ? trim($_GET['id']) : '';
 
@@ -150,14 +150,14 @@ $current_url = "https://" . $_SERVER['HTTP_HOST'] . $_SERVER['REQUEST_URI'];
 
         <div class="full_blogs_section_cta">
           <div class="row align-items-center">
-            <div class="col-md-4">
+            <!-- <div class="col-md-4">
               <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="">
-            </div>
+            </div> -->
             <div class="col-md-8">
               <div class="full_blogs_section_cta_content">
                 <h3>Ready to Transform Your Smile?</h3>
                 <p>Our expert team is here to help you achieve the smile you've always dreamed of.</p>
-                <a href="appointment_srinivasa_dental_hospital.php">
+                <a href="Appointment-Srinivasa-Dental-Hospital.php">
                   <button class="full_blogs_section_btn_blue">
                     <i class="bi bi-calendar-event me-2"></i> BOOK AN APPOINTMENT
                   </button>
@@ -170,24 +170,6 @@ $current_url = "https://" . $_SERVER['HTTP_HOST'] . $_SERVER['REQUEST_URI'];
       </div>
 
       <div class="col-lg-4">
-
-        <div class="full_blogs_section_sidebar_box">
-          <h3>About the Author</h3>
-          <div class="full_blogs_section_author">
-            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="">
-            <div>
-              <h5>Dr. Srikanth R.</h5>
-              <small>MDS - Cosmetic Dentistry</small><br>
-              <small>15+ Years Experience</small>
-            </div>
-          </div>
-          <p>Dr. Srikanth is a cosmetic dentistry specialist with a passion for creating beautiful, natural-looking smiles.</p>
-          <div class="full_blogs_section_social_round">
-            <a href="#"><i class="bi bi-facebook"></i></a>
-            <a href="#"><i class="bi bi-instagram"></i></a>
-            <a href="#"><i class="bi bi-linkedin"></i></a>
-          </div>
-        </div>
 
         <div class="full_blogs_section_sidebar_box full_blogs_section_share_box">
           <h3>Share This Article</h3>
@@ -224,7 +206,7 @@ $current_url = "https://" . $_SERVER['HTTP_HOST'] . $_SERVER['REQUEST_URI'];
             <p>No popular posts found.</p>
           <?php endif; ?>
 
-          <a href="blogs.php">
+          <a href="blogs_srinivasa_multispeciality_dental_hospital.php">
             <button class="full_blogs_section_outline_btn">VIEW ALL POSTS</button>
           </a>
         </div>
@@ -234,7 +216,7 @@ $current_url = "https://" . $_SERVER['HTTP_HOST'] . $_SERVER['REQUEST_URI'];
 
           <?php if ($category_result && $category_result->num_rows > 0): ?>
             <?php while ($cat = $category_result->fetch_assoc()): ?>
-              <a href="blogs.php?service=<?= urlencode($cat['service']) ?>" style="text-decoration:none;">
+              <a href="blogs_srinivasa_multispeciality_dental_hospital.php?service=<?= urlencode($cat['service']) ?>" style="text-decoration:none;">
                 <div class="full_blogs_section_category_item">
                   <span><?= htmlspecialchars($cat['service']) ?></span>
                   <span><?= $cat['total'] ?></span>
@@ -247,7 +229,7 @@ $current_url = "https://" . $_SERVER['HTTP_HOST'] . $_SERVER['REQUEST_URI'];
 
           <hr>
 
-          <a href="blogs.php" class="full_blogs_section_read_more">
+          <a href="blogs_srinivasa_multispeciality_dental_hospital.php" class="full_blogs_section_read_more">
             VIEW ALL CATEGORIES <i class="bi bi-arrow-right ms-1"></i>
           </a>
         </div>

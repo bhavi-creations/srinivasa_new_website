@@ -2280,7 +2280,7 @@
 
    .full_blogs_section_title {
        font-family: Georgia, serif;
-       font-size: 48px;
+       font-size: 32px;
        font-weight: 800;
        color: #263326;
        line-height: 1.15;
@@ -2565,7 +2565,7 @@
 
    @media(max-width:991px) {
        .full_blogs_section_title {
-           font-size: 34px;
+           font-size: 28px;
        }
 
        .full_blogs_section_treatment_grid {
@@ -4331,7 +4331,7 @@
 
    .full_blogs_section_title {
        font-family: Georgia, serif;
-       font-size: 48px;
+       font-size: 32px;
        font-weight: 800;
        color: #263326;
        line-height: 1.15;
@@ -4616,7 +4616,7 @@
 
    @media(max-width:991px) {
        .full_blogs_section_title {
-           font-size: 34px;
+           font-size: 28px;
        }
 
        .full_blogs_section_treatment_grid {
@@ -5651,6 +5651,23 @@ textarea {
     font-size: clamp(1.6rem, 1.2rem + 1vw, 2.4rem) !important;
     line-height: 1.12;
     text-wrap: balance;
+}
+
+/* Keep the full blog title compact despite the global h1 sizing rule. */
+.full_blogs_section_main .full_blogs_section_title {
+    font-size: 32px !important;
+}
+
+@media (max-width: 991.98px) {
+    .full_blogs_section_main .full_blogs_section_title {
+        font-size: 28px !important;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .full_blogs_section_main .full_blogs_section_title {
+        font-size: 26px !important;
+    }
 }
 
 @media (max-width: 1199.98px) {

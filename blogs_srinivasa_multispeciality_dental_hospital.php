@@ -1,5 +1,5 @@
 <?php
-include './db.connection/db_connection.php';
+include __DIR__ . '/db.connection/db_connection.php';
 
 $limit = 6;
 $page = isset($_GET['page']) && is_numeric($_GET['page']) ? (int)$_GET['page'] : 1;

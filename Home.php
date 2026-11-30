@@ -221,7 +221,7 @@
             </div>
             <h5>Clear Aligners</h5>
             <p>Clear aligners are transparent, custom trays that straighten teeth by gradually shifting them into proper alignment</p>
-            <a class="home_section_service_link" href="Invisalign-aligners-In-Kakinada.php">LEARN MORE →</a>
+            <a class="home_section_service_link" href="aligners.php">LEARN MORE →</a>
           </div>
         </div>
         <div class="swiper-slide">
@@ -363,7 +363,7 @@
             The procedure went well, and I feel much better now.</p>
           <div class="home_section_stars">★★★★★</div>
           <div class="home_section_patient">
-            <!-- <img src="./assets/img/1.png"> -->
+            <img src="./assets/img/testimonial-krishnaveni.png" alt="Indian patient" loading="lazy">
             <div><b>krishnaveni u</b><br></div>
             <!-- <div><b>Marina Masa</b><br><small>Patient</small></div> -->
           </div>
@@ -376,7 +376,7 @@
           <p>Went to srinivasa dental for tooth extraction and root canal...Dr krian raju listened to my problem with patience...he explained me all in detail...throughout the treatment he made me comfortable.</p>
           <div class="home_section_stars">★★★★★</div>
           <div class="home_section_patient">
-            <!-- <img src="https://randomuser.me/api/portraits/men/32.jpg"> -->
+            <img src="./assets/img/testimonial-singa-raju.png" alt="Indian patient" loading="lazy">
             <div><b>Singa Raju</b><br></div>
           </div>
         </div>
@@ -391,7 +391,7 @@
           </p>
           <div class="home_section_stars">★★★★★</div>
           <div class="home_section_patient">
-            <!-- <img src="https://randomuser.me/api/portraits/women/68.jpg"> -->
+            <img src="./assets/img/testimonial-john-son.png" alt="Indian patient" loading="lazy">
             <div><b>JOHN SON</b><br></div>
           </div>
         </div>

@@ -82,7 +82,7 @@ $category_result = $conn->query($category_sql);
 ?>
 
 
-<?php include 'header.php'; ?>
+<?php include __DIR__ . '/header.php'; ?>
 
 <style>
     .pagination-wrap {

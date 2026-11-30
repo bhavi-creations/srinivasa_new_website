@@ -74,13 +74,13 @@
                 <p class="about_section_story_text">
                     Over the years, we have grown into a trusted dental care destination, combining advanced technology with a personalized approach.
                 </p>
-                <button class="about_section_btn_blue">
+                <!-- <button class="about_section_btn_blue">
                     KNOW MORE ABOUT US <i class="bi bi-arrow-right ms-2"></i>
-                </button>
+                </button> -->
             </div>
 
             <div class="col-lg-3">
-                <img class="about_section_story_img" src="assets\img\about_middle_img.png" alt="About us">
+                <img class="about_section_story_img" src="./assets/img/srinivasa_tooth_s_mark111.png" alt="Srinivasa Dental tooth and S logo mark">
             </div>
 
             <div class="col-lg-5">

@@ -231,7 +231,7 @@
         <div class="service_section_card">
             <span class="service_section_number">13</span>
             <div class="service_section_icon">
-                <img src="./assets/img/icons/aligner.png" alt="Aligner" style="width: 50px; height: 50px;">
+                <img src="./assets/img/icons/aligners.png" alt="Aligner" style="width: 50px; height: 50px;">
             </div>
             <h4>Aligner</h4>
             <p>Aligners are custom-designed dental appliances that gradually move teeth into the desired position, helping improve teeth alignment and create a confident smile.</p>

@@ -1,21 +1,4 @@
-<?php
-$request_host = strtolower(preg_replace('/:\\d+$/', '', $_SERVER['HTTP_HOST'] ?? 'localhost'));
-$is_local_host = in_array($request_host, ['localhost', '127.0.0.1'], true);
-$is_blog_host = preg_match('/^blogs?\\./', $request_host) === 1;
-
-if ($is_local_host) {
-    $blogs_url = 'blogs_srinivasa_multispeciality_dental_hospital.php';
-} elseif ($is_blog_host) {
-    $blogs_url = '/';
-} else {
-    $request_scheme = (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off')
-        || ($_SERVER['HTTP_X_FORWARDED_PROTO'] ?? '') === 'https'
-        ? 'https'
-        : 'http';
-    $blog_domain = preg_replace('/^www\\./', '', $request_host);
-    $blogs_url = $request_scheme . '://blog.' . $blog_domain . '/';
-}
-?>
+<?php $blogs_url = 'blogs_srinivasa_multispeciality_dental_hospital.php'; ?>
 <!DOCTYPE html>
 <html lang="en">
 

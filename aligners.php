@@ -1,45 +1,45 @@
 <?php include 'header.php'; ?>
 
-<section class="tooth_extraction_hero Dental_implants_treatment_hero">
+<section class="tooth_extraction_hero aligner_treatment_hero">
   <div class="container">
 
     <div class="tooth_extraction_breadcrumb">
       <i class="bi bi-house-door"></i> Home
       <i class="bi bi-chevron-right mx-2"></i> Services
       <i class="bi bi-chevron-right mx-2"></i>
-      <b>Clear Aligners</b>
+      <b>Aligner Treatment</b>
     </div>
 
-    <h1 class="tooth_extraction_title">CLEAR ALIGNERS</h1>
+    <h1 class="tooth_extraction_title">ALIGNER TREATMENT</h1>
 
     <h2 class="tooth_extraction_subtitle">
-      Straighten Your Teeth.<br>
-      Transform Your Smile.
+      A Personalised Plan<br>
+      for Better Alignment.
     </h2>
 
     <p class="tooth_extraction_text">
-      Clear aligners are custom-made, transparent trays designed to gradually straighten your teeth. They offer a discreet, removable alternative to traditional braces for suitable patients.
+      Orthodontic aligners are planned to guide teeth into improved positions over time. An orthodontic assessment helps determine whether aligner treatment is suitable for your teeth, bite and treatment goals.
     </p>
 
     <div class="tooth_extraction_features">
       <div>
         <i class="bi bi-tooth"></i>
-        Clear &<br>Discreet
+        Custom<br>Treatment Plan
       </div>
 
       <div>
         <i class="bi bi-shield-check"></i>
-        Custom &<br>Comfortable Fit
+        Guided Tooth<br>Movement
       </div>
 
       <div>
         <i class="bi bi-award"></i>
-        Removable<br>Design
+        Progress<br>Monitoring
       </div>
 
       <div>
         <i class="bi bi-emoji-smile"></i>
-        Improves Smile<br>& Confidence
+        Retention<br>Planning
       </div>
     </div>
     <a href="Appointment-Srinivasa-Dental-Hospital.php">
@@ -59,9 +59,9 @@
       </div>
 
       <div>
-        <h5>HOW CLEAR ALIGNERS WORK</h5>
+        <h5>HOW ALIGNER TREATMENT WORKS</h5>
         <p class="mb-0">
-          Watch our video to learn how clear aligners gradually straighten your teeth.
+          Learn how an orthodontist plans and monitors aligner treatment.
         </p>
       </div>
     </div> -->
@@ -80,35 +80,35 @@
         <div class="col-lg col-md-4 col-6">
           <div class="tooth_extraction_strip_item">
             <i class="bi bi-tooth"></i>
-            Nearly Invisible<br>Appearance
+            Individual<br>Treatment Plan
           </div>
         </div>
 
         <div class="col-lg col-md-4 col-6">
           <div class="tooth_extraction_strip_item">
             <i class="bi bi-shield-check"></i>
-            Custom-Made<br>For Your Teeth
+            Planned Tooth<br>Movement
           </div>
         </div>
 
         <div class="col-lg col-md-4 col-6">
           <div class="tooth_extraction_strip_item">
             <i class="bi bi-cup-hot"></i>
-            Removable During<br>Meals
+            Orthodontist-Led<br>Care
           </div>
         </div>
 
         <div class="col-lg col-md-4 col-6">
           <div class="tooth_extraction_strip_item">
             <i class="bi bi-award"></i>
-            Gradual & Planned<br>Tooth Movement
+            Regular Progress<br>Reviews
           </div>
         </div>
 
         <div class="col-lg col-md-4 col-6">
           <div class="tooth_extraction_strip_item">
             <i class="bi bi-emoji-smile"></i>
-            Improves Smile<br>Confidence
+            Retainer<br>Planning
           </div>
         </div>
 
@@ -125,75 +125,76 @@
 
       <div class="col-lg-4">
         <img class="w-100 rounded"
-          src="assets\img\Dental_implant1.jpg">
+          src="assets/img/Clear_aligners.jpg"
+          alt="Orthodontic aligner treatment">
       </div>
 
-      <!-- WHO CAN GET DENTAL IMPLANTS -->
+      <!-- ALIGNER TREATMENT SUITABILITY -->
 
       <div class="col-lg-4">
         <div class="tooth_extraction_card">
 
           <div class="tooth_extraction_heading_small text-start">
-            WHO CAN GET CLEAR ALIGNERS?
+            WHO MAY BENEFIT FROM ALIGNER TREATMENT?
           </div>
 
-          <h3>Clear aligners may be suitable for patients who:</h3>
+          <h3>An orthodontic assessment can check whether aligners may help with:</h3>
 
           <ul>
             <li>
               <i class="bi bi-check-circle-fill"></i>
-              Have crowded or crooked teeth
+              Crowded or overlapping teeth
             </li>
 
             <li>
               <i class="bi bi-check-circle-fill"></i>
-              Have gaps between their teeth
+              Spaces between teeth
             </li>
 
             <li>
               <i class="bi bi-check-circle-fill"></i>
-              Have suitable bite alignment concerns
+              Selected bite alignment concerns
             </li>
 
             <li>
               <i class="bi bi-check-circle-fill"></i>
-              Prefer a discreet orthodontic treatment option
+              Teeth that have shifted after earlier orthodontic treatment
             </li>
           </ul>
 
         </div>
       </div>
 
-      <!-- IMPLANT STRUCTURE -->
+      <!-- ALIGNER TREATMENT FEATURES -->
 
       <div class="col-lg-4">
         <div class="tooth_extraction_card">
 
-          <h3>ALIGNER FEATURES</h3>
+          <h3>ALIGNER TREATMENT FEATURES</h3>
 
           <ul class="implant_structure_list">
 
             <li>
               <i class="bi bi-check-circle-fill"></i>
               <span class="implant_structure_item">
-                <b>Transparent Trays</b>
-                <span>Clear trays designed to fit your teeth</span>
+                <b>Personalised Planning</b>
+                <span>A treatment plan based on your teeth, bite and goals</span>
               </span>
             </li>
 
             <li>
               <i class="bi bi-check-circle-fill"></i>
               <span class="implant_structure_item">
-                <b>Attachments</b>
-                <span>Small tooth-coloured aids used when needed</span>
+                <b>Staged Tooth Movement</b>
+                <span>Planned steps guide the alignment process</span>
               </span>
             </li>
 
             <li>
               <i class="bi bi-check-circle-fill"></i>
               <span class="implant_structure_item">
-                <b>Custom Aligner Series</b>
-                <span>Sequential trays guide gradual tooth movement</span>
+                <b>Progress Reviews</b>
+                <span>Appointments help monitor fit and treatment progress</span>
               </span>
             </li>
 
@@ -206,7 +207,7 @@
     <!-- PROCESS SECTION -->
 
     <div class="tooth_extraction_heading_small">
-      — THE CLEAR ALIGNER PROCESS —
+      — THE ALIGNER TREATMENT PROCESS —
     </div>
 
     <h2 class="tooth_extraction_heading">
@@ -220,7 +221,7 @@
           <span>01</span>
           <i class="bi bi-search"></i>
           <h5>Consultation</h5>
-          <p>Comprehensive examination and digital imaging.</p>
+          <p>An orthodontic assessment of your teeth, bite and goals.</p>
         </div>
       </div>
 
@@ -229,7 +230,7 @@
           <span>02</span>
           <i class="bi bi-clipboard2-pulse"></i>
           <h5>Digital Scanning</h5>
-          <p>Digital scans or impressions capture your teeth.</p>
+          <p>Records are collected to plan your tooth alignment.</p>
         </div>
       </div>
 
@@ -238,7 +239,7 @@
           <span>03</span>
           <i class="bi bi-tools"></i>
           <h5>Treatment Plan</h5>
-          <p>A personalized tooth movement plan is created.</p>
+          <p>Your orthodontist explains the recommended treatment plan.</p>
         </div>
       </div>
 
@@ -246,8 +247,8 @@
         <div class="tooth_extraction_process_card">
           <span>04</span>
           <i class="bi bi-hourglass-split"></i>
-          <h5>Aligner Fitting</h5>
-          <p>Custom aligners are fitted and wear instructions provided.</p>
+          <h5>Aligner Delivery</h5>
+          <p>Your appliance is fitted and care instructions are explained.</p>
         </div>
       </div>
 
@@ -256,7 +257,7 @@
           <span>05</span>
           <i class="bi bi-link-45deg"></i>
           <h5>Progress Monitoring</h5>
-          <p>Sequential aligners and regular reviews guide tooth movement.</p>
+          <p>Regular appointments help track your progress and next steps.</p>
         </div>
       </div>
 
@@ -265,13 +266,13 @@
           <span>06</span>
           <i class="bi bi-gem"></i>
           <h5>Smile Retention</h5>
-          <p>Retainers help maintain your newly aligned smile.</p>
+          <p>Your orthodontist will advise on retention after active treatment.</p>
         </div>
       </div>
 
     </div>
 
-    <!-- BENEFITS + SUCCESS RATE + BEFORE AFTER -->
+      <!-- ALIGNER TREATMENT DETAILS -->
 
     <div class="row g-4 mt-3">
 
@@ -280,33 +281,33 @@
       <div class="col-lg-4">
         <div class="tooth_extraction_card">
 
-          <h3>BENEFITS OF CLEAR ALIGNERS</h3>
+          <h3>ALIGNER TREATMENT ADVANTAGES</h3>
 
           <ul>
 
             <li>
               <i class="bi bi-check-circle-fill"></i>
-              Offers a discreet appearance
+              Provides a planned approach to tooth alignment
             </li>
 
             <li>
               <i class="bi bi-check-circle-fill"></i>
-              Allows easy removal during meals
+              Treatment is adjusted to your individual orthodontic needs
             </li>
 
             <li>
               <i class="bi bi-check-circle-fill"></i>
-              Makes brushing and flossing easier
+              Progress can be reviewed during scheduled appointments
             </li>
 
             <li>
               <i class="bi bi-check-circle-fill"></i>
-              Gradually corrects suitable alignment concerns
+              Staged treatment guides selected tooth movements
             </li>
 
             <li>
               <i class="bi bi-check-circle-fill"></i>
-              Supports lasting alignment with retainer use
+              Retention planning helps maintain treatment results
             </li>
 
           </ul>
@@ -314,21 +315,21 @@
         </div>
       </div>
 
-      <!-- SUCCESS RATE -->
+      <!-- TREATMENT GUIDANCE -->
 
       <div class="col-lg-4">
         <div class="tooth_extraction_card">
 
-          <h3>RECOMMENDED DAILY WEAR</h3>
+          <h3>FOLLOW YOUR TREATMENT PLAN</h3>
 
-          <h2 style="font-size:58px;color:#c98b2c;font-family:Georgia,serif;font-weight:900;">
-            20–22
+          <h2 style="font-size:38px;color:#c98b2c;font-family:Georgia,serif;font-weight:900;">
+            As Prescribed
           </h2>
 
-          <h4>Hours Per Day</h4>
+          <h4>By Your Orthodontist</h4>
 
           <p>
-            Wear your aligners as directed by your orthodontist to support planned tooth movement.
+            Follow the wear, care and review instructions given for your specific aligner treatment.
           </p>
 
         </div>
@@ -343,9 +344,9 @@
 
           <div class="tooth_extraction_before_after">
 
-            <img src="assets\img\Before_implant.jpg" class="img-fluid">
+            <img src="assets/img/Before_clearalligners1.jpg" class="img-fluid" alt="Before aligner treatment">
 
-            <img src="assets\img\After_implant.jpg" class="img-fluid">
+            <img src="assets/img/After_clearalligners1.jpg" class="img-fluid" alt="After aligner treatment">
 
           </div>
 
@@ -373,11 +374,11 @@
       <div class="col-lg-4">
         <div class="tooth_extraction_faq_card">
           <h5>
-            Are clear aligners painful?
+            Can aligner treatment cause discomfort?
             <i class="bi bi-chevron-down"></i>
           </h5>
           <p>
-            Mild pressure or temporary discomfort may occur when starting a new set of aligners.
+            Some people notice temporary pressure or soreness during tooth movement. Contact your orthodontist if discomfort concerns you.
           </p>
         </div>
       </div>
@@ -397,11 +398,11 @@
       <div class="col-lg-4">
         <div class="tooth_extraction_faq_card">
           <h5>
-            Are clear aligners better than braces?
+            Is aligner treatment suitable for every patient?
             <i class="bi bi-chevron-down"></i>
           </h5>
           <p>
-            Clear aligners are discreet and removable, while braces may be more suitable for certain complex cases.
+            No. Suitability depends on your teeth, bite and treatment goals. An orthodontist can assess your case and discuss appropriate options.
           </p>
         </div>
       </div>
@@ -421,10 +422,10 @@
         </div>
 
         <div class="col-lg-5">
-          <h3>Ready to Straighten Your Smile?</h3>
+          <h3>Considering Aligner Treatment?</h3>
 
           <p class="mb-0">
-            Schedule your consultation today and discover whether clear aligners are the right choice for a straighter, more confident smile.
+            Book an orthodontic assessment to find out whether aligner treatment is appropriate for your teeth, bite and goals.
           </p>
         </div>
 

@@ -224,6 +224,21 @@
                     </div>
                 </a>
             </div>
+
+
+            <div class="col-lg-3 col-md-6">
+    <a href="Aligner-Treatment-In-Kakinada.php">
+        <div class="service_section_card">
+            <span class="service_section_number">13</span>
+            <div class="service_section_icon">
+                <img src="./assets/img/icons/aligner.png" alt="Aligner" style="width: 50px; height: 50px;">
+            </div>
+            <h4>Aligner</h4>
+            <p>Aligners are custom-designed dental appliances that gradually move teeth into the desired position, helping improve teeth alignment and create a confident smile.</p>
+            <a href="aligners.php">LEARN MORE <i class="bi bi-arrow-right ms-2"></i></a>
+        </div>
+    </a>
+</div>
         </div>
 
         <div class="service_section_cta">
@@ -270,6 +285,10 @@
                         </button>
                     </a>
                 </div>
+
+
+
+                
             </div>
         </div>
 

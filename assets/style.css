@@ -3058,6 +3058,14 @@
            url("./img/Dental_implants_treatment1.jpg");
    }
 
+   .aligner_treatment_hero {
+       background:
+           linear-gradient(90deg, #fff 0%, #ffffff 41%, rgba(255, 255, 255, .08) 100%),
+           url("./img/Clear_aligners.jpg");
+       background-size: cover;
+       background-position: center right;
+   }
+
    .dental_crown_bridge_hero {
        background:
            linear-gradient(90deg, #fff 0%, #ffffff 41%, rgba(255, 255, 255, .08) 100%),

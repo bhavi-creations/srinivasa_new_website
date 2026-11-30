@@ -227,7 +227,7 @@
 
 
             <div class="col-lg-3 col-md-6">
-    <a href="Aligner-Treatment-In-Kakinada.php">
+    <a href="aligners.php">
         <div class="service_section_card">
             <span class="service_section_number">13</span>
             <div class="service_section_icon">
@@ -244,7 +244,7 @@
         <div class="service_section_cta">
             <div class="row align-items-center g-4">
                 <div class="col-lg-3 d-flex align-items-center gap-3">
-                    <div class="service_section_cta_icon"><i class="bi bi-calendar2-check"></i></div>
+                    <!-- <div class="service_section_cta_icon"><i class="bi bi-calendar2-check"></i></div> -->
                     <div>
                         <div class="service_section_cta_title">Ready for a Healthier Smile?</div>
                         <small>Book your appointment today and experience the difference.</small>

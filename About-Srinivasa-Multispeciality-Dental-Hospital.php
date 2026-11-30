@@ -80,7 +80,7 @@
             </div>
 
             <div class="col-lg-3">
-                <img class="about_section_story_img" src="./assets/img/srinivasa_tooth_s_mark111.png" alt="Srinivasa Dental tooth and S logo mark">
+                <img class="about_section_story_img" src="./assets/img/srinivasa_tooth_s_mark.png" alt="Srinivasa Dental tooth and S logo mark">
             </div>
 
             <div class="col-lg-5">

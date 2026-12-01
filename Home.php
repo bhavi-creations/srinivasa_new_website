@@ -346,7 +346,7 @@
   </div>
 </section>
 
-<section class="home_section_testimonials">
+<!-- <section class="home_section_testimonials">
   <div class="container">
     <div class="home_section_heading_small">— PATIENTS LOVE US —</div>
     <h2 class="home_section_heading">What Our Patients Say</h2>
@@ -360,9 +360,8 @@
             The procedure went well, and I feel much better now.</p>
           <div class="home_section_stars">★★★★★</div>
           <div class="home_section_patient">
-            <!-- <img src="./assets/img/testimonial-krishnaveni.png" alt="Indian patient" loading="lazy"> -->
+            <img src="./assets/img/testimonial-krishnaveni.png" alt="Indian patient" loading="lazy">
             <div><b>krishnaveni u</b><br></div>
-            <!-- <div><b>Marina Masa</b><br><small>Patient</small></div> -->
           </div>
         </div>
       </div>
@@ -373,7 +372,7 @@
           <p>Went to srinivasa dental for tooth extraction and root canal...Dr krian raju listened to my problem with patience...he explained me all in detail...throughout the treatment he made me comfortable.</p>
           <div class="home_section_stars">★★★★★</div>
           <div class="home_section_patient">
-            <!-- <img src="./assets/img/testimonial-singa-raju.png" alt="Indian patient" loading="lazy"> -->
+            <img src="./assets/img/testimonial-singa-raju.png" alt="Indian patient" loading="lazy">
             <div><b>Singa Raju</b><br></div>
           </div>
         </div>
@@ -388,7 +387,7 @@
           </p>
           <div class="home_section_stars">★★★★★</div>
           <div class="home_section_patient">
-            <!-- <img src="./assets/img/testimonial-john-son.png" alt="Indian patient" loading="lazy"> -->
+            <img src="./assets/img/testimonial-john-son.png" alt="Indian patient" loading="lazy">
             <div><b>JOHN SON</b><br></div>
           </div>
         </div>
@@ -399,7 +398,7 @@
 
     </div>
   </div>
-</section>
+</section> -->
 
 <!-- Swiper JS -->
 <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
@@ -434,5 +433,163 @@
     }
   });
 </script>
+
+
+
+
+<section class="testimonial-section">
+
+    <div class="container">
+
+        <!-- Section Heading -->
+        <div class="testimonial-heading text-center">
+
+            <div class="top-label">
+                <span></span>
+                <i class="bi bi-award"></i>
+                PATIENTS LOVE US
+                <span></span>
+            </div>
+
+            <h2>What Our Patients Say</h2>
+
+            <div class="heading-underline"></div>
+
+        </div>
+
+
+        <!-- Testimonial Cards -->
+        <div class="row g-4">
+
+            <!-- Card 1 -->
+            <div class="col-lg-4 col-md-6">
+
+                <div class="testimonial-card">
+
+                    <div class="quote-icon">
+                        <i class="bi bi-quote"></i>
+                    </div>
+
+                    <p class="review-text">
+                        The dental treatment was smooth and painless.
+                        Kiran raju sir explained everything clearly.
+                        I'm very satisfied with the care I received.
+                        The staff was friendly and professional.
+                        The procedure went well, and I feel much better now.
+                    </p>
+
+                    <div class="stars">
+                        ★★★★★
+                    </div>
+
+                    <div class="review-divider"></div>
+
+                    <div class="patient-info">
+
+                        <div class="patient-icon">
+                            <i class="bi bi-person"></i>
+                        </div>
+
+                        <h5>krishnaveni u</h5>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Card 2 -->
+            <div class="col-lg-4 col-md-6">
+
+                <div class="testimonial-card">
+
+                    <div class="quote-icon">
+                        <i class="bi bi-quote"></i>
+                    </div>
+
+                    <p class="review-text">
+                        Went to srinivasa dental for tooth extraction
+                        and root canal...Dr kiran raju listened to my
+                        problem with patience...he explained me all
+                        in detail...throughout the treatment he made
+                        me comfortable.
+                    </p>
+
+                    <div class="stars">
+                        ★★★★★
+                    </div>
+
+                    <div class="review-divider"></div>
+
+                    <div class="patient-info">
+
+                        <div class="patient-icon">
+                            <i class="bi bi-person"></i>
+                        </div>
+
+                        <h5>Singa Raju</h5>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Card 3 -->
+            <div class="col-lg-4 col-md-6">
+
+                <div class="testimonial-card">
+
+                    <div class="quote-icon">
+                        <i class="bi bi-quote"></i>
+                    </div>
+
+                    <p class="review-text">
+                        "A huge thank you to the team at Srinivasa
+                        Dental Clinic! You guys did an amazing job
+                        with my treatment. The clinic has such a clean
+                        and eco-friendly vibe, and the doctors are
+                        so kind and professional. Definitely the top
+                        choice for dental care in Kakinada! TQ!" 😊 ❤️
+                    </p>
+
+                    <div class="stars">
+                        ★★★★★
+                    </div>
+
+                    <div class="review-divider"></div>
+
+                    <div class="patient-info">
+
+                        <div class="patient-icon">
+                            <i class="bi bi-person"></i>
+                        </div>
+
+                        <h5>JOHN SON</h5>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- View All Reviews Button -->
+        <div class="text-center view-reviews">
+
+            <a href="testimonials.php" class="view-btn">
+                View All Reviews
+                <i class="bi bi-arrow-right"></i>
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
 
 <?php include 'footer.php'; ?>

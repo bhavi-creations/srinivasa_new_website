@@ -49,27 +49,18 @@
     </div>
   </div>
 
-  <div class="home_section_floating_contact">
-    <!-- Call Link -->
+  <!-- <div class="home_section_floating_contact">
+   
     <a href="tel:+919290019948" class="home_section_float_item text-decoration-none text-reset">
       <i class="bi bi-telephone-fill"></i>Call Us
     </a>
 
-    <!-- <div class="home_section_float_item"><i class="bi bi-telephone-fill"></i>Call Us</div>
-    <div class="home_section_float_item whatsapp"><i class="bi bi-whatsapp"></i>WhatsApp</div> -->
+   
     <a href="https://share.google/UqH0YaDpLaXSGi8qX" target="_blank">
       <div class="home_section_float_item"><i class="bi bi-geo-alt-fill"></i>Location</div>
     </a>
-  </div>
+  </div> -->
 
-  <a href="https://wa.me/919290019948?text=Hi!%20I%20am%20interested%20in%20your%20services."
-     target="_blank"
-     rel="noopener noreferrer"
-     class="home_section_whatsapp_float"
-     aria-label="Chat with Srinivasa Dental on WhatsApp"
-     title="WhatsApp us">
-    <i class="bi bi-whatsapp" aria-hidden="true"></i>
-  </a>
 </section>
 
 <div class="container">

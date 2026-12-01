@@ -21,7 +21,8 @@
             🦷 SRINIVASA <span>DENTAL</span>
         </a> -->
         <a class="navbar-brand site-brand-logo" href="Home.php" aria-label="Srinivasa Dental Hospital home">
-            <img src="./assets/img/Srinivasa_new.png" alt="Srinivasa Dental Hospital" class="img-fluid">
+            <!-- <img src="./assets/img/Srinivasa_new_1.png" alt="Srinivasa Dental Hospital" class="img-fluid"> -->
+            <img src="./assets/img/logo.png" alt="Srinivasa Dental Hospital" class="img-fluid">
         </a>
 
         <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#home_section_menu" aria-controls="home_section_menu" aria-expanded="false" aria-label="Toggle navigation">

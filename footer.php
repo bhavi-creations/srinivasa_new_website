@@ -4,7 +4,9 @@
       <div class="col-lg-3">
         <div class="home_section_logo mb-3">
           <!-- 🦷 SRINIVASA <span>DENTAL</span> -->
-          <img src="./assets/img/Srinivasa_new.png" alt=" logo" class="img-fluid" style="max-width: 280px;">
+          <!-- <img src="./assets/img/Srinivasa_new.png" alt=" logo" class="img-fluid" style="max-width: 280px;"> -->
+          <img src="./assets/img/logo.png" alt=" logo" class="img-fluid" style="max-width: 280px;">
+
 
 
         </div>
@@ -13,7 +15,7 @@
           <a href="https://www.facebook.com/srinivasadentalkakinada/" target="_blank"><i class="bi bi-facebook"></i></a>
           <a href="https://www.instagram.com/srinivasadentalkakinada/" target="_blank"><i class="bi bi-instagram"></i></a>
           <a href="https://www.youtube.com/@srinivasadentalkakinada" target="_blank"><i class="bi bi-youtube"></i></a>
-          <a href="https://www.linkedin.com/login/?session_redirect=https%3A%2F%2Fwww.linkedin.com%2Fcompany%2F99449038%2Fadmin%2Fdashboard%2F" target="_blank"><i class="bi bi-whatsapp"></i></a>
+          <a href="https://wa.me/919290019948" target="_blank" rel="noopener noreferrer" aria-label="Chat with Srinivasa Dental on WhatsApp"><i class="bi bi-whatsapp"></i></a>
         </div>
       </div>
 
@@ -119,31 +121,42 @@
   </div>
 
 <style>
-  .whatsapp-link{
-          width: 40px;
-        height: 39px;
-        position: fixed;
-        bottom: 75px;
-        right: 11px;
-        background-color: rgb(37, 211, 102);
-        color: rgb(255, 255, 255);
-        font-size: 30px;
-        text-align: center;
-        padding: 5px;
-        border-radius: 50%;
-        text-decoration: none;
+  .whatsapp-link {
+    box-sizing: border-box;
+    width: 60px;
+    height: 60px;
+    position: fixed;
+    right: 14px;
+    bottom: 75px;
+    z-index: 1080;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #25d366;
+    color: #fff;
+    border-radius: 50%;
+    text-decoration: none;
+  }
 
-        .whatsapp-link i {
-          width: 30px !important;
-          height: 30px !important;
-        }
-        }
-  </style>
+  .whatsapp-link i {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    font-size: 40px;
+    line-height: 1;
+  }
+</style>
 
-   <a href="https://api.whatsapp.com/send?phone=9246658770" style="color: #fff;" class="whatsapp-link" 
-     target="_blank" >
-     <i class="fab fa-whatsapp" ></i>
- </a>
+<a href="https://wa.me/919290019948?text=Hi!%20I%20am%20interested%20in%20your%20services."
+   class="whatsapp-link"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="Chat with Srinivasa Dental on WhatsApp">
+  <i class="fab fa-whatsapp" aria-hidden="true"></i>
+</a>
 </footer>
 
 <script>

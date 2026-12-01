@@ -6599,7 +6599,7 @@ textarea {
     position: relative;
     isolation: isolate;
     overflow: hidden;
-    padding: 65px 0 85px;
+    padding: 35px 0 50px;
     background: linear-gradient(
         110deg,
         #032b23 0%,
@@ -6610,6 +6610,10 @@ textarea {
         #ffffff 100%
     );
     font-family: 'Manrope', sans-serif;
+}
+
+.founder-section + .founder-section {
+    margin-top: 10px;
 }
 
 .founder-section *,
@@ -6636,10 +6640,10 @@ textarea {
     display: flex;
     align-items: center;
     gap: 12px;
-    font-size: clamp(12px, 1.15vw, 20px);
+    font-size: clamp(12px, .95vw, 16px);
     font-weight: 800;
     letter-spacing: 1.2px;
-    margin-bottom: 25px;
+    margin-bottom: 16px;
     white-space: nowrap;
 }
 
@@ -6654,19 +6658,19 @@ textarea {
 
 .founder-name {
     font-family: 'Playfair Display', Georgia, serif;
-    font-size: clamp(32px, 3.4vw, 72px);
+    font-size: clamp(24px, 2vw, 36px) !important;
     font-weight: 800;
     line-height: 1.08;
     letter-spacing: -1px;
     color: #ffffff;
-    margin: 0 0 24px;
+    margin: 0 0 14px;
 }
 
 .founder-designation {
     display: inline-block;
     width: 100%;
-    padding: 16px 20px;
-    border-radius: 18px;
+    padding: 11px 15px;
+    border-radius: 14px;
     background: linear-gradient(
         110deg,
         #c6a052,
@@ -6674,22 +6678,22 @@ textarea {
         #d6b567
     );
     color: #06382c;
-    font-size: clamp(16px, 1.35vw, 27px);
+    font-size: clamp(14px, 1vw, 20px);
     font-weight: 800;
-    line-height: 1.4;
+    line-height: 1.35;
     box-shadow: 0 8px 25px rgba(0,0,0,.15);
 }
 
 .gold-divider {
-    width: 95px;
+    width: 75px;
     height: 2px;
     background: #d6b567;
-    margin: 28px 0 22px;
+    margin: 18px 0 14px;
 }
 
 .founder-description {
-    font-size: clamp(15px, 1.15vw, 23px);
-    line-height: 1.8;
+    font-size: clamp(14px, 1.05vw, 17px) !important;
+    line-height: 1.65;
     font-weight: 500;
     color: #f1f5f3;
     margin-bottom: 8px;
@@ -6698,9 +6702,9 @@ textarea {
 .founder-quote {
     font-family: 'Playfair Display', Georgia, serif;
     color: #f0d48d;
-    font-size: clamp(19px, 1.5vw, 30px);
+    font-size: clamp(16px, 1.2vw, 20px) !important;
     font-style: italic;
-    line-height: 1.5;
+    line-height: 1.4;
     margin-bottom: 0;
 }
 
@@ -6709,8 +6713,8 @@ textarea {
 .founder-image-wrapper {
     position: relative;
     width: 100%;
-    max-width: 550px;
-    aspect-ratio: 4 / 5;
+    max-width: 380px;
+    height: 360px;
     margin: 0 auto;
     display: flex;
     align-items: flex-end;
@@ -6728,7 +6732,7 @@ textarea {
         #252b2a
     );
     border: 4px solid #dfbf72;
-    border-radius: 65px 55px 65px 55px;
+    border-radius: 50px 42px 50px 42px;
     transform: skewX(-9deg);
     box-shadow:
         0 0 22px rgba(238,209,137,.35),
@@ -6751,14 +6755,14 @@ textarea {
 
 .founder-expertise {
     position: relative;
-    padding: 10px 0;
+    padding: 6px 0;
 }
 
 .expertise-item {
     display: flex;
     align-items: center;
-    gap: 20px;
-    padding: 19px 0;
+    gap: 14px;
+    padding: 11px 0;
     border-bottom: 1px solid rgba(6,60,49,.12);
     transition: transform .3s ease;
 }
@@ -6772,28 +6776,28 @@ textarea {
 }
 
 .expertise-icon {
-    width: clamp(55px, 4.3vw, 85px);
-    height: clamp(55px, 4.3vw, 85px);
+    width: clamp(46px, 3.8vw, 64px);
+    height: clamp(46px, 3.8vw, 64px);
     flex-shrink: 0;
     border-radius: 50%;
     display: flex;
     align-items: center;
     justify-content: center;
     color: #ffffff;
-    font-size: clamp(24px, 2vw, 38px);
+    font-size: clamp(20px, 1.6vw, 30px);
     background: radial-gradient(
         circle at 30% 20%,
         #16634d,
         #06382c 65%
     );
-    border: 3px solid #d6b567;
+    border: 2px solid #d6b567;
     box-shadow: 0 5px 12px rgba(0,0,0,.13);
 }
 
 .expertise-text {
     color: #07382c;
-    font-size: clamp(16px, 1.2vw, 25px);
-    line-height: 1.45;
+    font-size: clamp(14px, 1vw, 18px);
+    line-height: 1.4;
     font-weight: 500;
 }
 
@@ -6808,7 +6812,7 @@ textarea {
     bottom: 0;
     left: 0;
     width: 100%;
-    height: 95px;
+    height: 48px;
     pointer-events: none;
     z-index: 1;
 }
@@ -6823,13 +6827,13 @@ textarea {
     }
 
     .founder-section {
-        padding-top: 45px;
-        padding-bottom: 65px;
+        padding-top: 30px;
+        padding-bottom: 42px;
     }
 
     .expertise-item {
-        gap: 14px;
-        padding: 15px 0;
+        gap: 12px;
+        padding: 9px 0;
     }
 
     .founder-subtitle {
@@ -6843,7 +6847,7 @@ textarea {
 @media (max-width: 1199.98px) {
 
     .founder-section {
-        padding: 50px 0 70px;
+        padding: 30px 0 42px;
         background: linear-gradient(
             155deg,
             #032b23,
@@ -6852,29 +6856,31 @@ textarea {
     }
 
     .founder-image-wrapper {
-        max-width: 440px;
+        max-width: 350px;
+        height: 320px;
     }
 
     .founder-expertise {
         background: #f8faf7;
-        padding: 20px 30px;
-        border-radius: 25px;
+        padding: 14px 22px;
+        border-radius: 20px;
         display: grid;
         grid-template-columns: repeat(2, minmax(0, 1fr));
-        column-gap: 25px;
-        margin-top: 15px;
+        column-gap: 18px;
+        margin-top: 10px;
     }
 
     .expertise-item {
-        gap: 15px;
+        gap: 12px;
+        padding: 9px 0;
     }
 
     .founder-name {
-        font-size: clamp(32px, 4.5vw, 55px);
+        font-size: clamp(24px, 3.2vw, 36px) !important;
     }
 
     .founder-wave {
-        height: 55px;
+        height: 40px;
     }
 }
 
@@ -6883,7 +6889,11 @@ textarea {
 @media (max-width: 767.98px) {
 
     .founder-section {
-        padding: 35px 0 55px;
+        padding: 16px 0 30px;
+    }
+
+    .founder-section .row {
+        --bs-gutter-y: .5rem;
     }
 
     .founder-container {
@@ -6897,79 +6907,80 @@ textarea {
 
     .founder-subtitle {
         justify-content: center;
-        font-size: 12px;
-        gap: 10px;
-        margin-bottom: 18px;
+        font-size: 11px;
+        gap: 8px;
+        margin-bottom: 12px;
     }
 
     .founder-subtitle span {
-        width: 25px;
+        width: 22px;
     }
 
     .founder-name {
-        font-size: clamp(30px, 8vw, 44px);
-        line-height: 1.15;
-        margin-bottom: 20px;
+        font-size: clamp(22px, 6vw, 28px) !important;
+        line-height: 1.1;
+        margin-bottom: 14px;
     }
 
     .founder-designation {
-        font-size: 16px;
-        padding: 13px 12px;
-        border-radius: 12px;
+        font-size: 14px;
+        padding: 10px 12px;
+        border-radius: 10px;
     }
 
     .gold-divider {
-        margin: 22px auto 18px;
-        width: 65px;
+        margin: 16px auto 12px;
+        width: 55px;
     }
 
     .founder-description {
-        font-size: 15px;
-        line-height: 1.8;
+        font-size: 14px;
+        line-height: 1.55;
     }
 
     .founder-quote {
-        font-size: 21px;
+        font-size: 16px;
     }
 
     .founder-image-wrapper {
-        max-width: 320px;
-        margin: 12px auto;
+        max-width: 180px;
+        height: 190px;
+        margin: 4px auto;
     }
 
     .founder-image-frame {
-        border-radius: 35px;
-        border-width: 3px;
+        border-radius: 28px;
+        border-width: 2px;
         inset: 5% 7% 0;
     }
 
     .founder-expertise {
         display: flex;
         flex-direction: column;
-        padding: 12px 18px;
-        border-radius: 20px;
-        margin-top: 10px;
+        padding: 6px 12px;
+        border-radius: 16px;
+        margin-top: 4px;
     }
 
     .expertise-item {
-        gap: 15px;
-        padding: 16px 0;
+        gap: 7px;
+        padding: 4px 0;
     }
 
     .expertise-icon {
-        width: 54px;
-        height: 54px;
-        font-size: 24px;
+        width: 28px;
+        height: 28px;
+        font-size: 14px;
         border-width: 2px;
     }
 
     .expertise-text {
-        font-size: 15px;
-        line-height: 1.5;
+        font-size: 12px;
+        line-height: 1.25;
     }
 
     .founder-wave {
-        height: 35px;
+        height: 28px;
     }
 }
 
@@ -6983,17 +6994,17 @@ textarea {
     }
 
     .founder-designation {
-        font-size: 14px;
+        font-size: 13px;
     }
 
     .expertise-text {
-        font-size: 14px;
+        font-size: 11.5px;
     }
 
     .expertise-icon {
-        width: 46px;
-        height: 46px;
-        font-size: 21px;
+        width: 26px;
+        height: 26px;
+        font-size: 13px;
     }
 }
 

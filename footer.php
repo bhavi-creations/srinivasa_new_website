@@ -15,7 +15,7 @@
           <a href="https://www.facebook.com/srinivasadentalkakinada/" target="_blank"><i class="bi bi-facebook"></i></a>
           <a href="https://www.instagram.com/srinivasadentalkakinada/" target="_blank"><i class="bi bi-instagram"></i></a>
           <a href="https://www.youtube.com/@srinivasadentalkakinada" target="_blank"><i class="bi bi-youtube"></i></a>
-          <a href="https://wa.me/919290019948" target="_blank" rel="noopener noreferrer" aria-label="Chat with Srinivasa Dental on WhatsApp"><i class="bi bi-whatsapp"></i></a>
+          <!-- <a href="https://wa.me/919290019948" target="_blank" rel="noopener noreferrer" aria-label="Chat with Srinivasa Dental on WhatsApp"><i class="bi bi-whatsapp"></i></a> -->
         </div>
       </div>
 

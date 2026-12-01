@@ -79,7 +79,54 @@ $current_url = "https://" . $_SERVER['HTTP_HOST'] . $_SERVER['REQUEST_URI'];
 
 <?php include 'header.php'; ?>
 
+<style>
+  /* Main Blog Image & Video - Cut avvakunda full ga kanipinchela */
+  .full_blogs_section_feature_img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto !important;
+    max-height: 550px;
+    object-fit: contain !important;
+    border-radius: 10px;
+    margin: 20px auto;
+    background-color: #f8f9fa;
+  }
 
+  /* Article lo unna images kuda cut avvakunda all devices lo fit ayyela */
+  .full_blogs_section_article img {
+    display: block;
+    max-width: 100% !important;
+    width: auto;
+    height: auto !important;
+    object-fit: contain !important;
+    border-radius: 8px;
+    margin: 15px auto;
+  }
+
+  /* Popular Posts lo unna images cut avvakunda */
+  .full_blogs_section_popular_item img {
+    width: 85px;
+    min-width: 85px;
+    height: auto !important;
+    max-height: 75px;
+    object-fit: contain !important;
+    border-radius: 6px;
+    background-color: #f8f9fa;
+  }
+
+  /* Mobile & Tablet screens lo extra clean ga kanipinchela */
+  @media (max-width: 768px) {
+    .full_blogs_section_feature_img {
+      max-height: 340px;
+    }
+    .full_blogs_section_popular_item img {
+      width: 72px;
+      min-width: 72px;
+      max-height: 65px;
+    }
+  }
+</style>
 
 <section class="full_blogs_section_main">
   <div class="container">
@@ -109,8 +156,6 @@ $current_url = "https://" . $_SERVER['HTTP_HOST'] . $_SERVER['REQUEST_URI'];
 
         <div class="full_blogs_section_meta">
           <span><i class="bi bi-calendar3"></i> <?= $date ?></span>
-          <span><i class="bi bi-person"></i> Editor</span>
-          <span><i class="bi bi-clock"></i> 5 min read</span>
         </div>
 
         <?php if (!empty($video)): ?>
@@ -150,9 +195,6 @@ $current_url = "https://" . $_SERVER['HTTP_HOST'] . $_SERVER['REQUEST_URI'];
 
         <div class="full_blogs_section_cta">
           <div class="row align-items-center">
-            <!-- <div class="col-md-4">
-              <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="">
-            </div> -->
             <div class="col-md-8">
               <div class="full_blogs_section_cta_content">
                 <h3>Ready to Transform Your Smile?</h3>
@@ -195,7 +237,7 @@ $current_url = "https://" . $_SERVER['HTTP_HOST'] . $_SERVER['REQUEST_URI'];
               $p_date = date("M d, Y", strtotime($p['created_at']));
             ?>
               <div class="full_blogs_section_popular_item" onclick="window.location.href='<?= $p_url ?>'" style="cursor:pointer;">
-                <img src="<?= $p_img ?>" alt="">
+                <img src="<?= $p_img ?>" alt="<?= htmlspecialchars($p['title']) ?>">
                 <div>
                   <h5><?= htmlspecialchars($p['title']) ?></h5>
                   <small><i class="bi bi-clock"></i> <?= $p_date ?></small>
@@ -270,7 +312,5 @@ document.getElementById("telugu-btn").addEventListener("click", function () {
   document.getElementById("english-btn").classList.remove("active");
 });
 </script>
-
-
 
 <?php include 'footer.php'; ?>

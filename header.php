@@ -34,7 +34,7 @@
                 <li class="nav-item"><a class="nav-link" href="Home.php">HOME</a></li>
                 <li class="nav-item"><a class="nav-link" href="About-Srinivasa-Multispeciality-Dental-Hospital.php">ABOUT US</a></li>
                 <li class="nav-item"><a class="nav-link" href="Services-Srinivasa-Multispeciality-Dental-Hospital.php">SERVICES</a></li>
-                <!-- <li class="nav-item"><a class="nav-link" href="doctors.php">DOCTORS</a></li> -->
+                <li class="nav-item"><a class="nav-link" href="before_&_after.php">Before & After</a></li>
 
                 <li class="nav-item"><a class="nav-link" href="<?= htmlspecialchars($blogs_url, ENT_QUOTES, 'UTF-8') ?>">BLOGS</a></li>
                 <!-- <li class="nav-item"><a class="nav-link" href="news_letter.php">NEWS LETTER</a></li> -->

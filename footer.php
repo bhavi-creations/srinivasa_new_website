@@ -47,7 +47,7 @@
 
 
             <!-- COLUMN 2: LINKS -->
-            <div class="col-lg-2 col-md-6">
+            <div class="col-lg-2  d-lg-block d-none">
 
                 <div class="footer-new-section__column">
 
@@ -98,7 +98,7 @@
 
 
             <!-- COLUMN 3: CONTACT US -->
-            <div class="col-lg-4 col-md-6">
+            <div class="col-lg-4 col-md-6 ">
 
                 <div class="footer-new-section__column">
 
@@ -182,7 +182,7 @@
 
 
             <!-- COLUMN 4: GALLERY -->
-            <div class="col-lg-3 col-md-6">
+            <div class="col-lg-3  d-lg-block d-none">
 
                 <div class="footer-new-section__column">
 

@@ -333,7 +333,7 @@ $category_result = $conn->query($category_sql);
                     </p>
                 <?php endif; ?>
 
-                <div class="blogs_section_newsletter">
+                <!-- <div class="blogs_section_newsletter">
                     <div class="row align-items-center g-3">
                         <div class="col-lg-2">
                             <div class="blogs_section_news_icon">
@@ -355,7 +355,7 @@ $category_result = $conn->query($category_sql);
                             </div>
                         </div>
                     </div>
-                </div>
+                </div> -->
 
             </div>
 

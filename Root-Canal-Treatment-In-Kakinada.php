@@ -1,5 +1,6 @@
 <?php include 'header.php'; ?>
 
+<main class="root_canal_treatment_page">
 <section class="tooth_extraction_hero root_canal_treatment_hero">
   <div class="container">
     <div class="tooth_extraction_breadcrumb">
@@ -39,17 +40,17 @@
   <div class="container">
     <div class="tooth_extraction_strip_box">
       <div class="row g-0">
-        <div class="col-lg col-md-4 col-12">
-          <div class="tooth_extraction_strip_item"><i class="bi bi-pc-display"></i>Advanced Technology<br><small>Latest rotary instruments for precision</small></div>
+        <div class="col-lg col-md-4 col-6">
+          <div class="tooth_extraction_strip_item"><i class="bi bi-pc-display"></i><span>Advanced Technology<small>Latest rotary instruments for precision</small></span></div>
         </div>
-        <div class="col-lg col-md-4 col-12">
-          <div class="tooth_extraction_strip_item"><i class="bi bi-emoji-smile"></i>Painless Treatment<br><small>Comfortable & virtually pain-free experience</small></div>
+        <div class="col-lg col-md-4 col-6">
+          <div class="tooth_extraction_strip_item"><i class="bi bi-emoji-smile"></i><span>Painless Treatment<small>Comfortable & virtually pain-free experience</small></span></div>
         </div>
-        <div class="col-lg col-md-4 col-12">
-          <div class="tooth_extraction_strip_item"><i class="bi bi-person-badge"></i>Experienced Endodontists<br><small>Specialized care for best results</small></div>
+        <div class="col-lg col-md-4 col-6">
+          <div class="tooth_extraction_strip_item"><i class="bi bi-person-badge"></i><span>Experienced Endodontists<small>Specialized care for best results</small></span></div>
         </div>
-        <div class="col-lg col-md-4 col-12">
-          <div class="tooth_extraction_strip_item"><i class="bi bi-shield-check"></i>Safe & Hygienic<br><small>Sterile environment for your safety</small></div>
+        <div class="col-lg col-md-4 col-6">
+          <div class="tooth_extraction_strip_item"><i class="bi bi-shield-check"></i><span>Safe & Hygienic<small>Sterile environment for your safety</small></span></div>
         </div>
       </div>
     </div>
@@ -127,8 +128,8 @@
         <div class="tooth_extraction_card">
           <h3>BEFORE & AFTER</h3>
           <div class="tooth_extraction_before_after">
-            <img src="assets\img\Before_rootcanal.jpg" class="img-fluid">
-            <img src=".\assets\img\After_rootcanal.jpg" class="img-fluid">
+            <img src="assets\img\Before_rootcanal.jpg" class="img-fluid" alt="Tooth before root canal treatment">
+            <img src=".\assets\img\After_rootcanal.jpg" class="img-fluid" alt="Tooth after root canal treatment">
           </div>
           <div class="tooth_extraction_ba_labels"><span>BEFORE</span><span>AFTER</span></div>
           <p class="text-center mt-2 mb-0"><small>Treatment results may vary for individual cases.</small></p>
@@ -165,7 +166,7 @@
           <div class="tooth_extraction_cta_icon"><i class="bi bi-calendar-event"></i></div>
         </div>
         <div class="col-lg-5">
-          <h3>Relieve Pain & Save Your Smile</h3>
+          <h3>Relieve Pain &amp; <span>Save Your Smile</span></h3>
           <p class="mb-0">Book your appointment today and let our experts take care of your dental health.</p>
         </div>
         <div class="col-lg-6 text-lg-end">
@@ -177,5 +178,6 @@
 
   </div>
 </section>
+</main>
 
 <?php include 'footer.php'; ?>

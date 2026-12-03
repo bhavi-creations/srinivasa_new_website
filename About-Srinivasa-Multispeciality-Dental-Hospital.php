@@ -130,10 +130,7 @@
                         <span></span>
                     </div>
 
-                    <h2 class="founder-name">
-                        DR. D.V.S<br>
-                        KIRAN RAJU
-                    </h2>
+                    <h2 class="founder-name">DR. D.V.S KIRAN RAJU</h2>
 
                     <div class="founder-designation">
                         MDS – Orthodontist<br>
@@ -266,10 +263,7 @@
                         <span></span>
                     </div>
 
-                    <h2 class="founder-name">
-                        DR. LAKSHMI<br>
-                        DEEPIKA
-                    </h2>
+                    <h2 class="founder-name">DR. LAKSHMI DEEPIKA</h2>
 
                     <div class="founder-designation">
                         MDS – Implantologist<br>
@@ -429,10 +423,7 @@
                         <span></span>
                     </div>
 
-                    <h2 class="founder-name">
-                        DR. RAGA MOUNIKA<br>
-                        CHAKKAPALLI
-                    </h2>
+                    <h2 class="founder-name founder-name-long">DR. RAGA MOUNIKA CHAKKAPALLI</h2>
 
                     <div class="founder-designation">
                         MDS – Prosthodontist<br>
@@ -602,10 +593,7 @@
                         <span></span>
                     </div>
 
-                    <h2 class="founder-name">
-                        DR. TLV<br>
-                        CHANDRIKA
-                    </h2>
+                    <h2 class="founder-name">DR. TLV CHANDRIKA</h2>
 
                     <div class="founder-designation">
                         MDS – Pedodontist<br>
@@ -773,10 +761,7 @@
                         <span></span>
                     </div>
 
-                    <h2 class="founder-name">
-                        DR. V.<br>
-                        HARSHITHA
-                    </h2>
+                    <h2 class="founder-name">DR. V. HARSHITHA</h2>
 
                     <div class="founder-designation">
                         BDS – General Dental Surgeon
@@ -911,10 +896,7 @@
                         <span></span>
                     </div>
 
-                    <h2 class="founder-name">
-                        DR. P.<br>
-                        RESHMIKA
-                    </h2>
+                    <h2 class="founder-name">DR. P. RESHMIKA</h2>
 
                     <div class="founder-designation">
                         BDS – General Dental Surgeon

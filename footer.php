@@ -309,48 +309,74 @@
 
 </footer>
 
-
-
+<dialog class="footer-gallery-dialog" id="footerGalleryDialog" aria-label="Dental gallery">
+    <button type="button" class="footer-gallery-dialog__button footer-gallery-dialog__close"
+            aria-label="Close gallery" autofocus>&times;</button>
+    <div class="footer-gallery-dialog__viewer">
+        <button type="button" class="footer-gallery-dialog__button footer-gallery-dialog__previous"
+                aria-label="Previous image">&lsaquo;</button>
+        <img class="footer-gallery-dialog__image" src="./assets/img/2.png" alt="Dental Gallery 1">
+        <button type="button" class="footer-gallery-dialog__button footer-gallery-dialog__next"
+                aria-label="Next image">&rsaquo;</button>
+    </div>
+</dialog>
 
 <script>
-  const footerImages = document.querySelectorAll(".footer_gallery_img");
+  (() => {
+    const gallery = document.getElementById("footerGalleryDialog");
+    if (typeof gallery.showModal !== "function") return;
 
-  const footerPopup = document.getElementById("footerGalleryPopup");
+    const links = document.querySelectorAll(".footer-new-section__gallery a");
+    const image = gallery.querySelector(".footer-gallery-dialog__image");
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+    let currentIndex = 0;
+    let slideAnimation;
 
-  const footerPopupImg = document.getElementById("footerPopupImage");
-
-  const footerClose = document.querySelector(".footer_gallery_close");
-
-
-  footerImages.forEach(img => {
-
-    img.addEventListener("click", () => {
-
-      footerPopup.classList.add("active");
-
-      footerPopupImg.src = img.src;
-
-    });
-
-  });
-
-
-  footerClose.addEventListener("click", () => {
-
-    footerPopup.classList.remove("active");
-
-  });
-
-
-  footerPopup.addEventListener("click", (e) => {
-
-    if (e.target === footerPopup) {
-
-      footerPopup.classList.remove("active");
-
+    function showImage(index) {
+      currentIndex = (index + links.length) % links.length;
+      const link = links[currentIndex];
+      image.src = link.href;
+      image.alt = link.querySelector("img").alt;
     }
 
-  });
+    function moveImage(direction) {
+      slideAnimation?.cancel();
+      showImage(currentIndex + direction);
+      if (!reducedMotion.matches) {
+        slideAnimation = image.animate([
+          { transform: `translateX(${direction * 16}px)`, opacity: 0.5 },
+          { transform: "translateX(0)", opacity: 1 }
+        ], { duration: 180, easing: "ease-out" });
+      }
+    }
+
+    links.forEach((link, index) => {
+      link.setAttribute("aria-haspopup", "dialog");
+      link.addEventListener("click", (event) => {
+        if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        slideAnimation?.cancel();
+        showImage(index);
+        link.focus({ preventScroll: true });
+        gallery.showModal();
+      });
+    });
+
+    gallery.querySelector(".footer-gallery-dialog__close").addEventListener("click", () => gallery.close());
+    gallery.querySelector(".footer-gallery-dialog__previous").addEventListener("click", () => moveImage(-1));
+    gallery.querySelector(".footer-gallery-dialog__next").addEventListener("click", () => moveImage(1));
+
+    gallery.addEventListener("click", (event) => {
+      if (event.target === gallery) gallery.close();
+    });
+
+    gallery.addEventListener("keydown", (event) => {
+      if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
+        event.preventDefault();
+        moveImage(event.key === "ArrowLeft" ? -1 : 1);
+      }
+    });
+  })();
 </script>
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>

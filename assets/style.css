@@ -1929,321 +1929,178 @@
        }
    }
 
-   /* BEFOR AND AFTER SECTION   */
-   .befor_and_after_navbar {
-       background: linear-gradient(90deg, #173b19, #3b741f);
-       padding: 18px 0;
-   }
+/* Before and After gallery */
 
-   .befor_and_after_logo {
-       color: #fff;
-       font-size: 28px;
-       font-weight: 700;
-       line-height: 1;
-       text-decoration: none;
-   }
+.before-after-page {
+    background: #f7f8f3;
+}
 
-   .befor_and_after_logo span {
-       display: block;
-       font-size: 13px;
-       letter-spacing: 5px;
-       color: #fff;
-   }
+.before-after-hero {
+    padding: clamp(2.5rem, 6vw, 4.75rem) 0;
+    border-bottom: 3px solid #d6b567;
+    background: linear-gradient(115deg, #032a23, #075044);
+    color: #fff;
+    text-align: center;
+}
 
-   .befor_and_after_navbar .nav-link {
-       color: #fff !important;
-       font-weight: 700;
-       font-size: 13px;
-       margin: 0 13px;
-   }
+.before-after-hero h1 {
+    margin: 0 0 0.75rem;
+    font-family: Georgia, serif;
+    font-weight: 700;
+}
 
-   .befor_and_after_btn_gold {
-       background: linear-gradient(135deg, #f8d58b, #c98b2c);
-       border: 0;
-       color: #173b19;
-       padding: 13px 25px;
-       border-radius: 8px;
-       font-weight: 800;
-   }
+.before-after-hero h1 span {
+    color: #f2d68f;
+}
 
-   .befor_and_after_hero {
-       background:
-           linear-gradient(90deg, #fff 0%, #fff 42%, rgba(255, 255, 255, .2) 100%),
-           url("https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=1500&q=80");
-       background-size: cover;
-       background-position: center right;
-       padding: 35px 0 70px;
-   }
+.before-after-hero p {
+    margin: 0 auto;
+    color: #edf4ee;
+}
 
-   .befor_and_after_breadcrumb {
-       font-size: 13px;
-       margin-bottom: 25px;
-   }
+.before-after-gallery {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: clamp(1rem, 2.5vw, 2rem);
+    padding-top: clamp(1.25rem, 4vw, 3rem);
+    padding-bottom: clamp(2rem, 5vw, 4rem);
+}
 
-   .befor_and_after_hero_title {
-       font-family: Georgia, serif;
-       font-size: 44px;
-       font-weight: 800;
-       color: #263326;
-       line-height: 1.2;
-   }
+@media (min-width: 768px) {
+    .before-after-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
 
-   .befor_and_after_hero_title span {
-       color: #c49a2a;
-   }
+.before-after-card {
+    overflow: hidden;
+    border: 1px solid #dce5d9;
+    border-radius: 1rem;
+    background: #fff;
+    box-shadow: 0 8px 20px rgba(3, 42, 35, 0.07);
+}
 
-   .befor_and_after_hero_text {
-       max-width: 620px;
-       line-height: 1.8;
-       margin-top: 20px;
-   }
+.before-after-card__title {
+    margin: 0;
+    font-family: Georgia, serif;
+    font-size: clamp(1.125rem, 1rem + 0.65vw, 1.5rem) !important;
+    font-weight: 700;
+}
 
-   .befor_and_after_filter {
-       padding: 28px 0;
-   }
+.before-after-card__title a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding: 1rem clamp(0.875rem, 2vw, 1.25rem);
+    color: #063c31;
+    text-decoration: none;
+}
 
-   .befor_and_after_filter_box {
-       background: #fff;
-       border: 1px solid #e2e9d9;
-       border-radius: 12px;
-       padding: 12px;
-       display: flex;
-       gap: 15px;
-       flex-wrap: wrap;
-       box-shadow: 0 8px 25px rgba(0, 0, 0, .04);
-   }
+.before-after-card__title a:hover {
+    text-decoration: underline;
+}
 
-   .befor_and_after_filter_btn {
-       border: 1px solid #e3e9dc;
-       background: #fff;
-       border-radius: 8px;
-       padding: 12px 22px;
-       font-weight: 800;
-       color: #263326;
-       font-size: 14px;
-   }
+.before-after-card__title a:focus-visible {
+    outline-offset: -4px;
+}
 
-   .befor_and_after_filter_btn.active {
-       background: #173b19;
-       color: #fff;
-   }
+.before-after-comparison {
+    --split: 50%;
+    --handle-radius: 1.375rem;
 
-   .befor_and_after_gallery {
-       padding: 10px 0 35px;
-   }
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    aspect-ratio: 9 / 5;
+    background: #e7ede5;
+}
 
-   .befor_and_after_card {
-       background: #fff;
-       border: 1px solid #e2e9d9;
-       border-radius: 12px;
-       overflow: hidden;
-       box-shadow: 0 8px 25px rgba(0, 0, 0, .06);
-       height: 100%;
-   }
+.before-after-comparison__photo,
+.before-after-comparison__range {
+    position: absolute;
+    inset: 0;
+}
 
-   .befor_and_after_images {
-       display: grid;
-       grid-template-columns: 1fr 1fr;
-       position: relative;
-   }
+.before-after-comparison__photo--before {
+    clip-path: inset(0 calc(100% - var(--split)) 0 0);
+}
 
-   .befor_and_after_images img {
-       width: 100%;
-       height: 170px;
-       object-fit: cover;
-   }
+.before-after-comparison__photo--after {
+    clip-path: inset(0 0 0 var(--split));
+}
 
-   .befor_and_after_tag {
-       position: absolute;
-       top: 10px;
-       background: rgba(0, 0, 0, .65);
-       color: #fff;
-       padding: 5px 10px;
-       border-radius: 4px;
-       font-size: 11px;
-       font-weight: 800;
-   }
+.before-after-comparison__photo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
 
-   .befor_and_after_tag.before {
-       left: 10px;
-   }
+.before-after-comparison__label {
+    position: absolute;
+    bottom: 0.625rem;
+    left: 0.625rem;
+    padding: 0.25rem 0.625rem;
+    border-radius: 0.375rem;
+    background: rgba(3, 42, 35, 0.92);
+    color: #fff;
+    font-size: 0.8125rem;
+    font-weight: 700;
+}
 
-   .befor_and_after_tag.after {
-       right: 10px;
-   }
+.before-after-comparison__photo--after .before-after-comparison__label {
+    right: 0.625rem;
+    left: auto;
+}
 
-   .befor_and_after_compare {
-       position: absolute;
-       left: 50%;
-       top: 50%;
-       transform: translate(-50%, -50%);
-       width: 35px;
-       height: 35px;
-       border-radius: 50%;
-       background: #fff;
-       display: flex;
-       align-items: center;
-       justify-content: center;
-       color: #173b19;
-       font-weight: 800;
-       box-shadow: 0 4px 12px rgba(0, 0, 0, .18);
-   }
+.before-after-comparison::after {
+    position: absolute;
+    inset-block: 0;
+    left: var(--split);
+    width: 2px;
+    transform: translateX(-50%);
+    background: #fff;
+    box-shadow: 0 0 6px rgba(3, 42, 35, 0.65);
+    pointer-events: none;
+    content: "";
+}
 
-   .befor_and_after_card_body {
-       padding: 24px;
-       display: flex;
-       gap: 18px;
-       align-items: flex-start;
-   }
+.before-after-comparison__range {
+    z-index: 2;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    opacity: 0;
+    cursor: ew-resize;
+    touch-action: pan-y;
+}
 
-   .befor_and_after_card_icon {
-       min-width: 50px;
-       height: 50px;
-       border-radius: 8px;
-       background: #f5f8ef;
-       display: flex;
-       align-items: center;
-       justify-content: center;
-       font-size: 27px;
-       color: #3b741f;
-   }
+.before-after-comparison__handle {
+    position: absolute;
+    z-index: 1;
+    top: 50%;
+    left: clamp(var(--handle-radius), var(--split), calc(100% - var(--handle-radius)));
+    display: grid;
+    place-items: center;
+    width: calc(2 * var(--handle-radius));
+    height: calc(2 * var(--handle-radius));
+    transform: translate(-50%, -50%);
+    border: 2px solid #fff;
+    border-radius: 50%;
+    background: #063c31;
+    box-shadow: 0 2px 10px rgba(3, 42, 35, 0.35);
+    color: #fff;
+    font-size: 1.375rem;
+    font-weight: 700;
+    line-height: 1;
+    pointer-events: none;
+}
 
-   .befor_and_after_card h4 {
-       font-family: Georgia, serif;
-       font-size: 18px;
-       font-weight: 800;
-       margin-bottom: 8px;
-   }
-
-   .befor_and_after_card p {
-       font-size: 14px;
-       line-height: 1.7;
-       margin-bottom: 10px;
-   }
-
-   .befor_and_after_link {
-       color: #c49a2a;
-       text-decoration: none;
-       font-weight: 800;
-       font-size: 13px;
-   }
-
-   .befor_and_after_stats {
-       background: linear-gradient(90deg, #173b19, #3b741f);
-       border-radius: 12px;
-       color: #fff;
-       padding: 25px 30px;
-       margin: 25px 0 35px;
-   }
-
-   .befor_and_after_stat_item {
-       display: flex;
-       align-items: center;
-       gap: 20px;
-       border-right: 1px solid rgba(255, 255, 255, .25);
-   }
-
-   .befor_and_after_stat_item:last-child {
-       border-right: 0;
-   }
-
-   .befor_and_after_stat_icon {
-       width: 65px;
-       height: 65px;
-       border-radius: 50%;
-       border: 1px solid #c49a2a;
-       color: #c49a2a;
-       display: flex;
-       align-items: center;
-       justify-content: center;
-       font-size: 34px;
-   }
-
-   .befor_and_after_stat_number {
-       font-size: 34px;
-       font-weight: 900;
-       line-height: 1;
-   }
-
-   .befor_and_after_testimonials {
-       background: #fafbf7;
-       padding: 55px 0;
-   }
-
-   .befor_and_after_test_title {
-       font-family: Georgia, serif;
-       font-size: 34px;
-       font-weight: 800;
-   }
-
-   .befor_and_after_test_card {
-       background: #fff;
-       border-radius: 12px;
-       padding: 28px;
-       box-shadow: 0 8px 25px rgba(0, 0, 0, .06);
-       height: 100%;
-   }
-
-   .befor_and_after_quote {
-       font-size: 36px;
-       color: #c49a2a;
-       line-height: 1;
-   }
-
-   .befor_and_after_patient {
-       display: flex;
-       align-items: center;
-       gap: 15px;
-       margin-top: 20px;
-   }
-
-   .befor_and_after_patient img {
-       width: 55px;
-       height: 55px;
-       border-radius: 50%;
-       object-fit: cover;
-   }
-
-   .befor_and_after_stars {
-       color: #c49a2a;
-       font-size: 13px;
-   }
-
-   .befor_and_after_cta {
-       background: linear-gradient(90deg, #173b19, #3b741f);
-       color: #fff;
-       border-radius: 14px;
-       padding: 28px 35px;
-       margin: 35px 0;
-   }
-
-   .befor_and_after_cta h3 {
-       font-family: Georgia, serif;
-       font-weight: 800;
-   }
-
-   .befor_and_after_footer {
-       background: linear-gradient(90deg, #173b19, #3b741f);
-       color: #fff;
-       padding: 45px 0 20px;
-   }
-
-
-
-   @media(max-width:991px) {
-       .befor_and_after_hero_title {
-           font-size: 36px;
-       }
-
-       .befor_and_after_stat_item {
-           border-right: 0;
-           margin-bottom: 25px;
-       }
-
-       .befor_and_after_images img {
-           height: 145px;
-       }
-   }
+.before-after-comparison__range:focus-visible + .before-after-comparison__handle {
+    outline: 3px solid #d6b567;
+    outline-offset: 2px;
+}
 
    /* fullblogs section  */
    .full_blogs_section_btn_gold {
@@ -5603,7 +5460,6 @@ textarea {
     .apointment_section_hero_title,
     .blogs_section_hero_title,
     .service_section_hero_title,
-    .befor_and_after_hero_title,
     .clear_aligners_hero_title,
     .contact_us_title,
     .news_letter_1_hero_title {

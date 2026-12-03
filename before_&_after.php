@@ -1,7 +1,1 @@
-<?php include 'header.php'; ?>
-
-
-
-
-
-<?php include 'footer.php'; ?>
+<?php require __DIR__ . '/before_after.php'; ?>

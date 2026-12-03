@@ -12,7 +12,7 @@
             <p class="about_section_hero_text">
                 At Srinivasa Dental, we are committed to providing world-class dental care with compassion, innovation, and excellence. Your smile is our passion.
             </p>
-            <a href="appointment_srinivasa_multispeciality_dental_hospital.php"> <button class="about_section_btn_blue">
+            <a href="Appointment-Srinivasa-Dental-Hospital.php"> <button class="about_section_btn_blue">
                     BOOK APPOINTMENT <i class="bi bi-calendar-event ms-2"></i>
                 </button></a>
         </div>

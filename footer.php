@@ -98,7 +98,7 @@
 
 
             <!-- COLUMN 3: CONTACT US -->
-            <div class="col-lg-4 col-md-6 ">
+            <div class="col-lg-4 col-md-6  d-md-block d-none">
 
                 <div class="footer-new-section__column">
 

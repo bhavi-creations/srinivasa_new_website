@@ -10600,7 +10600,10 @@ html:has(.footer-gallery-dialog[open]) {
 }
 
 .clear_aligners_hero_feature i {
+    display: inline-flex;
     flex: 0 0 34px;
+    align-items: center;
+    justify-content: center;
     width: 34px;
     height: 34px;
     margin: 0;
@@ -10609,7 +10612,6 @@ html:has(.footer-gallery-dialog[open]) {
     background: var(--root-green);
     color: #ffffff;
     font-size: 17px;
-    line-height: 32px;
 }
 
 .clear_aligners_btn_blue,
@@ -10689,6 +10691,22 @@ html:has(.footer-gallery-dialog[open]) {
     color: #ffffff;
 }
 
+.clear_aligners_info_dark li {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+}
+
+.clear_aligners_info_dark li i {
+    flex-shrink: 0;
+    margin-right: 0;
+}
+
+.clear_aligners_faq_card h5 {
+    align-items: center;
+    gap: 12px;
+}
+
 .clear_aligners_info_card li i,
 .clear_aligners_faq_card h5 i {
     color: #b48623;
@@ -10760,7 +10778,6 @@ html:has(.footer-gallery-dialog[open]) {
         width: 30px;
         height: 30px;
         font-size: 15px;
-        line-height: 28px;
     }
 
     .clear_aligners_section {

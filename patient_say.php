@@ -207,10 +207,14 @@
           <p>Join thousands of happy patients who trusted us with their smiles.</p>
         </div>
         <div class="col-lg-3">
-          <button class="patients_say_btn_gold"><i class="bi bi-calendar-event"></i> BOOK APPOINTMENT</button>
+          <a href="Appointment-Srinivasa-Dental-Hospital.php" class="patients_say_btn_gold d-inline-block text-center text-decoration-none text-body">
+            <i class="bi bi-calendar-event"></i> BOOK APPOINTMENT
+          </a>
         </div>
         <div class="col-lg-3">
-          <button class="patients_say_btn_outline"><i class="bi bi-telephone"></i> CALL US NOW</button>
+          <a href="Contact-Srinivasa-Multispeciality-Dental-Hospital.php" class="patients_say_btn_outline d-inline-block text-center text-decoration-none">
+            <i class="bi bi-telephone"></i> CALL US NOW
+          </a>
         </div>
       </div>
     </div>

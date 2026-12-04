@@ -173,16 +173,13 @@ $pdf_result = $conn->query($pdf_sql);
                 </div>
 
                 <div class="col-lg-3">
-                    <a href="Appointment-Srinivasa-Dental-Hospital.php">
-                        <button class="service_section_btn_gold w-100 mb-3">
-                            BOOK APPOINTMENT
-                            <!-- <i class="bi bi-arrow-right ms-2"></i> -->
-                        </button></a>
+                    <a href="Appointment-Srinivasa-Dental-Hospital.php" class="service_section_btn_gold w-100 mb-3 d-inline-block text-center text-decoration-none">
+                      BOOK APPOINTMENT
+                      <!-- <i class="bi bi-arrow-right ms-2"></i> -->
+                    </a>
 
-                    <a href="Contact-Srinivasa-Multispeciality-Dental-Hospital.php">
-                        <button class="service_section_btn_outline w-100">
-                            <i class="bi bi-telephone me-2"></i> CALL US NOW
-                        </button>
+                    <a href="Contact-Srinivasa-Multispeciality-Dental-Hospital.php" class="service_section_btn_outline w-100 d-inline-block text-center text-decoration-none">
+                      <i class="bi bi-telephone me-2"></i> CALL US NOW
                     </a>
                 </div>
             </div>

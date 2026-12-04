@@ -11,8 +11,12 @@
       </p>
 
       <div class="d-flex gap-3 flex-wrap">
-        <a href="Appointment-Srinivasa-Dental-Hospital.php"><button class="home_section_btn_blue">BOOK APPOINTMENT <i class="bi bi-calendar-event ms-2"></i></button></a>
-        <a href="Contact-Srinivasa-Multispeciality-Dental-Hospital.php"><button class="home_section_btn_outline"><i class="bi bi-telephone me-2"></i> CALL US NOW</button></a>
+        <a href="Appointment-Srinivasa-Dental-Hospital.php" class="home_section_btn_blue d-inline-block text-center text-decoration-none">
+          BOOK APPOINTMENT <i class="bi bi-calendar-event ms-2"></i>
+        </a>
+        <a href="Contact-Srinivasa-Multispeciality-Dental-Hospital.php" class="home_section_btn_outline d-inline-block text-center text-decoration-none">
+          <i class="bi bi-telephone me-2"></i> CALL US NOW
+        </a>
       </div>
 
       <div class="home_section_features">
@@ -84,7 +88,9 @@
       </div>
       <div class="col-lg-2"><input type="date" class="form-control home_section_input"></div>
       <div class="col-lg-1">
-        <button class="home_section_btn_gold w-100">BOOK</button>
+        <a href="Appointment-Srinivasa-Dental-Hospital.php" class="home_section_btn_gold w-100 d-inline-block text-center text-decoration-none">
+          BOOK
+        </a>
       </div>
     </div>
   </div>

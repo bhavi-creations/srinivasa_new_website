@@ -42,16 +42,14 @@
         Retention<br>Planning
       </div>
     </div>
-    <a href="Appointment-Srinivasa-Dental-Hospital.php">
-      <button class="tooth_extraction_btn_blue me-3 mb-3">
-        BOOK APPOINTMENT
-        <i class="bi bi-calendar-event ms-2"></i>
-      </button></a>
-    <a href="Contact-Srinivasa-Multispeciality-Dental-Hospital.php">
-      <button class="tooth_extraction_btn_outline">
-        <i class="bi bi-telephone me-2"></i>
-        CALL US NOW
-      </button></a>
+    <a href="Appointment-Srinivasa-Dental-Hospital.php" class="tooth_extraction_btn_blue me-3 mb-3 d-inline-block text-center text-decoration-none">
+      BOOK APPOINTMENT
+      <i class="bi bi-calendar-event ms-2"></i>
+    </a>
+    <a href="Contact-Srinivasa-Multispeciality-Dental-Hospital.php" class="tooth_extraction_btn_outline d-inline-block text-center text-decoration-none">
+      <i class="bi bi-telephone me-2"></i>
+      CALL US NOW
+    </a>
 
     <!-- <div class="tooth_extraction_video_box">
       <div class="tooth_extraction_play">
@@ -359,6 +357,12 @@
             <small>*Results may vary from person to person.</small>
           </p>
 
+          <div class="text-center mt-3">
+            <a href="before_after.php" class="tooth_extraction_btn_gold d-inline-block text-decoration-none">
+              VIEW BEFORE &amp; AFTER
+            </a>
+          </div>
+
         </div>
       </div>
 
@@ -430,16 +434,14 @@
         </div>
 
         <div class="col-lg-6 text-lg-end">
-          <a href="Appointment-Srinivasa-Dental-Hospital.php">
-            <button class="tooth_extraction_btn_gold mb-2 ">
-              <i class="bi bi-calendar-event me-2"></i>
-              BOOK APPOINTMENT
-            </button></a>
-          <a href="Contact-Srinivasa-Multispeciality-Dental-Hospital.php">
-            <button class="tooth_extraction_btn_outline ms-2">
-              <i class="bi bi-telephone me-2"></i>
-              CALL US NOW
-            </button></a>
+          <a href="Appointment-Srinivasa-Dental-Hospital.php" class="tooth_extraction_btn_gold mb-2 d-block d-lg-inline-block text-center text-decoration-none">
+            <i class="bi bi-calendar-event me-2"></i>
+            BOOK APPOINTMENT
+          </a>
+          <a href="Contact-Srinivasa-Multispeciality-Dental-Hospital.php" class="tooth_extraction_btn_outline ms-2 d-block d-lg-inline-block text-center text-decoration-none">
+            <i class="bi bi-telephone me-2"></i>
+            CALL US NOW
+          </a>
 
         </div>
 

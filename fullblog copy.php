@@ -157,10 +157,8 @@ $current_url = "https://" . $_SERVER['HTTP_HOST'] . $_SERVER['REQUEST_URI'];
               <div class="full_blogs_section_cta_content">
                 <h3>Ready to Transform Your Smile?</h3>
                 <p>Our expert team is here to help you achieve the smile you've always dreamed of.</p>
-                <a href="Appointment-Srinivasa-Dental-Hospital.php">
-                  <button class="full_blogs_section_btn_blue">
-                    <i class="bi bi-calendar-event me-2"></i> BOOK AN APPOINTMENT
-                  </button>
+                <a href="Appointment-Srinivasa-Dental-Hospital.php" class="full_blogs_section_btn_blue d-inline-block text-center text-decoration-none">
+                  <i class="bi bi-calendar-event me-2"></i> BOOK AN APPOINTMENT
                 </a>
               </div>
             </div>

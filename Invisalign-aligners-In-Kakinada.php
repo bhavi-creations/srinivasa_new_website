@@ -15,20 +15,28 @@
         </p>
 
         <div class="clear_aligners_hero_features">
-            <div class="clear_aligners_hero_feature"><i class="bi bi-lips"></i>Virtually<br>Invisible</div>
-            <div class="clear_aligners_hero_feature"><i class="bi bi-emoji-smile"></i>Comfortable<br>& Removable</div>
-            <div class="clear_aligners_hero_feature"><i class="bi bi-calendar3"></i>Fewer Dental<br>Visits</div>
-            <div class="clear_aligners_hero_feature"><i class="bi bi-shield-check"></i>Safe &<br>Effective</div>
+            <div class="clear_aligners_hero_feature">
+                <i class="bi bi-eye-slash" aria-hidden="true"></i>
+                <span>Virtually<br>Invisible</span>
+            </div>
+            <div class="clear_aligners_hero_feature">
+                <i class="bi bi-emoji-smile" aria-hidden="true"></i>
+                <span>Comfortable<br>&amp; Removable</span>
+            </div>
+            <div class="clear_aligners_hero_feature">
+                <i class="bi bi-calendar3" aria-hidden="true"></i>
+                <span>Fewer Dental<br>Visits</span>
+            </div>
+            <div class="clear_aligners_hero_feature">
+                <i class="bi bi-shield-check" aria-hidden="true"></i>
+                <span>Safe &amp;<br>Effective</span>
+            </div>
         </div>
-        <a href="Appointment-Srinivasa-Dental-Hospital.php">
-            <button class="clear_aligners_btn_blue me-3 mb-3">
-                BOOK APPOINTMENT <i class="bi bi-calendar-event ms-2"></i>
-            </button>
+        <a href="Appointment-Srinivasa-Dental-Hospital.php" class="clear_aligners_btn_blue me-3 mb-3 d-inline-block text-center text-decoration-none">
+          BOOK APPOINTMENT <i class="bi bi-calendar-event ms-2"></i>
         </a>
-        <a href="Contact-Srinivasa-Multispeciality-Dental-Hospital.php">
-            <button class="clear_aligners_btn_outline">
-                <i class="bi bi-telephone me-2"></i> CALL US NOW
-            </button>
+        <a href="Contact-Srinivasa-Multispeciality-Dental-Hospital.php" class="clear_aligners_btn_outline d-inline-block text-center text-decoration-none">
+          <i class="bi bi-telephone me-2"></i> CALL US NOW
         </a>
         <!-- <div class="clear_aligners_video_box">
                 <div class="clear_aligners_play"><i class="bi bi-play-fill"></i></div>
@@ -111,7 +119,7 @@
             </div>
             <div class="col-lg-2 col-md-4">
                 <div class="clear_aligners_process_card"><span class="clear_aligners_process_number">04</span>
-                    <div class="clear_aligners_icon"><i class="bi bi-lips"></i></div>
+                    <div class="clear_aligners_icon"><i class="bi bi-box-seam" aria-hidden="true"></i></div>
                     <h5>Aligners Delivery</h5>
                     <p>You receive your aligners and wear them as directed.</p>
                 </div>
@@ -211,16 +219,12 @@
                     <p class="mb-0">Book your consultation today and take the first step towards a confident, beautiful smile.</p>
                 </div>
                 <div class="col-lg-5 text-lg-end">
-                    <a href="Appointment-Srinivasa-Dental-Hospital.php">
-                    <button class="clear_aligners_btn_gold me-3 mb-3">
-                        <i class="bi bi-calendar-event me-2"></i> BOOK APPOINTMENT
-                    </button>
-</a>
-                    <a href="Contact-Srinivasa-Multispeciality-Dental-Hospital.php">
-
-                    <button class="clear_aligners_btn_outline">
-                        <i class="bi bi-telephone me-2"></i> CALL US NOW
-                    </button></a>
+                    <a href="Appointment-Srinivasa-Dental-Hospital.php" class="clear_aligners_btn_gold me-3 mb-3 d-inline-block text-center text-decoration-none">
+                      <i class="bi bi-calendar-event me-2"></i> BOOK APPOINTMENT
+                    </a>
+                    <a href="Contact-Srinivasa-Multispeciality-Dental-Hospital.php" class="clear_aligners_btn_outline d-inline-block text-center text-decoration-none">
+                      <i class="bi bi-telephone me-2"></i> CALL US NOW
+                    </a>
                 </div>
             </div>
         </div>

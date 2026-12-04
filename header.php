@@ -40,10 +40,9 @@
                 <!-- <li class="nav-item"><a class="nav-link" href="news_letter.php">NEWS LETTER</a></li> -->
                 <li class="nav-item"><a class="nav-link" href="Contact-Srinivasa-Multispeciality-Dental-Hospital.php">CONTACT</a></li>
             </ul>
-            <a href="Appointment-Srinivasa-Dental-Hospital.php">
-                <button class="home_section_btn_gold">
-                    <i class="bi bi-calendar-event me-2"></i> BOOK APPOINTMENT
-                </button></a>
+            <a href="Appointment-Srinivasa-Dental-Hospital.php" class="home_section_btn_gold d-inline-block text-center text-decoration-none">
+              <i class="bi bi-calendar-event me-2"></i> BOOK APPOINTMENT
+            </a>
         </div>
     </div>
 </nav>

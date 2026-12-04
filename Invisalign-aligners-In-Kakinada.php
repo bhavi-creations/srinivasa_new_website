@@ -91,7 +91,7 @@
     </div>
 </section>
 
-<section class="clear_aligners_section pt-0">
+<section class="clear_aligners_section">
     <div class="container">
         <h2 class="clear_aligners_heading">The Clear Aligner Process</h2>
 
@@ -184,7 +184,7 @@
     </div>
 </section>
 
-<section class="clear_aligners_section pt-0">
+<section class="clear_aligners_section">
     <div class="container">
         <h2 class="clear_aligners_heading">Frequently Asked Questions</h2>
 

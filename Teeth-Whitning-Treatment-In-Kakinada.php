@@ -200,7 +200,7 @@
       </div>
     </div>
 
-    <h2 class="tooth_extraction_heading mt-4">Frequently Asked Questions</h2>
+    <h2 class="tooth_extraction_heading">Frequently Asked Questions</h2>
 
     <div class="row g-3">
       <div class="col-lg-4">

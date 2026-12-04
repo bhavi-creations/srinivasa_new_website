@@ -370,7 +370,7 @@
 
     <!-- FAQ HEADING -->
 
-    <h2 class="tooth_extraction_heading mt-4">
+    <h2 class="tooth_extraction_heading">
       Frequently Asked Questions
     </h2>
     <div class="row g-3">

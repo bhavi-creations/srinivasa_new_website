@@ -140,7 +140,7 @@
       </div>
     </div>
 
-    <h2 class="tooth_extraction_heading mt-4">Frequently Asked Questions</h2>
+    <h2 class="tooth_extraction_heading">Frequently Asked Questions</h2>
 
     <div class="row g-3">
       <div class="col-lg-4"><div class="tooth_extraction_faq_card"><h5>Does tooth extraction hurt? <i class="bi bi-chevron-down"></i></h5><p>No, the procedure is performed under local anesthesia, so you won't feel pain.</p></div></div>

@@ -96,7 +96,7 @@
       </div>
     </div>
 
-    <div class="tooth_extraction_heading_small mt-5">— THE TREATMENT PROCESS —</div>
+    <div class="tooth_extraction_heading_small">— THE TREATMENT PROCESS —</div>
     <h2 class="tooth_extraction_heading">Step-by-Step to Your Perfect Smile</h2>
 
     <div class="row g-3">
@@ -185,7 +185,7 @@
       </div>
     </div>
 
-    <h2 class="tooth_extraction_heading mt-4">Frequently Asked Questions</h2>
+    <h2 class="tooth_extraction_heading">Frequently Asked Questions</h2>
 
     <div class="row g-3">
       <div class="col-lg-4">

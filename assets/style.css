@@ -10228,6 +10228,10 @@ html:has(.footer-gallery-dialog[open]) {
     line-height: 1.15 !important;
 }
 
+.tooth_extraction_section > .container > .row + :is(.tooth_extraction_heading_small, .tooth_extraction_heading) {
+    padding-block-start: clamp(2rem, 4vw, 3rem);
+}
+
 .tooth_extraction_process_card {
     min-height: 245px;
     padding: 39px 15px 20px;

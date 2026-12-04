@@ -391,7 +391,7 @@
 
     </div>
 
-    <h2 class="tooth_extraction_heading mt-5">
+    <h2 class="tooth_extraction_heading">
       Frequently Asked Questions
     </h2>
 
